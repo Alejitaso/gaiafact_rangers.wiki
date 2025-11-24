@@ -1,21 +1,21 @@
-# 📚 Documentación Principal: Sistema de Gestión GaiaFact
+#  Documentación Principal: Sistema de Gestión GaiaFact
 
 ¡Bienvenidos a la Wiki de GaiaFact! Aquí se encuentra la documentación técnica y funcional de la aplicación.
 
 ---
 
-## 1. 📢 Estado Actual del Proyecto
+## 1.  Estado Actual del Proyecto
 
 | Versión | Última Modificación | Estado | Enlace al Historial |
 | :--- | :--- | :--- | :--- |
 | **V1.2.0** | 24 de Noviembre, 2025 | 🟢 Producción | [Ver 'Releases'](URL_A_TU_REPOSITORIO/releases) |
 | **V1.3.0** | Próximamente | 🟡 Desarrollo | [Ver 'Branch Dev'](URL_A_TU_REPOSITORIO/tree/development) |
 
-> 💡 **NOTA IMPORTANTE:** La documentación de la V1.2.0 es la estable. Si trabajas en nuevas funcionalidades, consulta la documentación en el branch `development`.
+>  **NOTA IMPORTANTE:** La documentación de la V1.2.0 es la estable. Si trabajas en nuevas funcionalidades, consulta la documentación en el branch `development`.
 
 ---
 
-## 2. 🗺️ Diagrama de Arquitectura General
+## 2.  Diagrama de Arquitectura General
 
 El sistema se basa en una arquitectura de microservicios con una puerta de enlace central (`API Gateway`).
 
@@ -31,7 +31,7 @@ A continuación, se muestra una vista de alto nivel de los principales component
 
 ---
 
-## 3. 📝 Historias de Usuario (Funcionalidad)
+## 3.  Historias de Usuario (Funcionalidad)
 
 ### Módulo: Facturación
 
@@ -45,7 +45,7 @@ Esta tabla detalla las historias de usuario implementadas en la versión actual.
 
 ---
 
-## 4. ⚙️ Guía de Despliegue (Para Desarrolladores)
+## 4.  Guía de Despliegue (Para Desarrolladores)
 
 ### Requisitos del Sistema
 
