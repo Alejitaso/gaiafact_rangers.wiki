@@ -1,4 +1,4 @@
-# 📚 Índice de la Documentación
+# Índice de la Documentación
 
 ¡Bienvenido a la wiki de gaiafact_rangers! Aquí encontrarás toda la documentación del proyecto.
 
