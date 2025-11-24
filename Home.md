@@ -41,7 +41,7 @@ Esta tabla detalla las historias de usuario implementadas en la versión actual.
 | :---: | :--- | :---: | :---: |
 | HU-001 | **Como** Administrador, **quiero** poder crear una factura electrónica, **para** registrar una venta oficial. | Facturación | ✅ Implementado |
 | HU-002 | **Como** Cliente, **quiero** recibir una notificación por correo, **para** confirmar que mi factura ha sido generada. | Notificaciones | ✅ Implementado |
-| HU-003 | **Como** Administrador, **quiero** un filtro por fecha, **para** buscar facturas rápidamente. | Reportes | 🚧 En Desarrollo |
+| HU-003 | **Como** Administrador, **quiero** un filtro por fecha, **para** buscar facturas rápidamente. | Reportes |  En Desarrollo |
 
 ---
 
