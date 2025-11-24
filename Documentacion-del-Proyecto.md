@@ -8,7 +8,6 @@
 
 ##  Diagramas del Proyecto
 * **Diagramas de Estructura**
-    * [Diagrama de Clases](Documentacion/Diagramas/Clases)
     * [Diagrama de Componentes](Documentacion/Diagramas/Componentes)
 * **Diagramas de Comportamiento**
 
