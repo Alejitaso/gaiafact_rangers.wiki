@@ -23,7 +23,7 @@ El sistema se basa en una arquitectura de microservicios con una puerta de enlac
 A continuación, se muestra una vista de alto nivel de los principales componentes y sus interacciones.
 
 
-<img src="https://github.com/user-attachments/assets/f14929ce-24f7-46d7-8a1f-5a279ae5feb1" width="720" height="400" alt="Diagrama de Arquitectura">
+<img src="https://github.com/user-attachments/assets/f14929ce-24f7-46d7-8a1f-5a279ae5feb1" width="715" height="400" alt="Diagrama de Arquitectura">
 
 * **Servicio de Usuarios (MS-AUTH):** Maneja la autenticación y autorización.
 * **Servicio de Facturación (MS-BILLING):** Procesa la creación de facturas.
