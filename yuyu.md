@@ -22,7 +22,7 @@ El sistema se basa en una arquitectura de microservicios con una puerta de enlac
 ### Diagrama de Componentes
 A continuación, se muestra una vista de alto nivel de los principales componentes y sus interacciones.
 
-![Diagrama de Componentes del Sistema](/uploads/componentes_v1_2_0.png)
+![Diagrama de Componentes del Sistema](https://github.com/user-attachments/assets/ac2c35ab-1a24-472e-989a-4dadec06f225)
 
 * **Servicio de Usuarios (MS-AUTH):** Maneja la autenticación y autorización.
 * **Servicio de Facturación (MS-BILLING):** Procesa la creación de facturas.
