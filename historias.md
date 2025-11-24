@@ -1,4 +1,4 @@
-## 📋 Historias de Usuario (Portal de Facturación - Cliente)
+## Historias de Usuario (Portal de Facturación - Cliente)
 
 Esta tabla documenta las funcionalidades de acceso y gestión de facturas, enfocándose en la perspectiva del **Cliente**.
 
