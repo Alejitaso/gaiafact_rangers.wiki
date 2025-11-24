@@ -1,1 +1,1 @@
-*[superadmin](diagramas\casos_de_usos
+* [superadmin](diagramas\casos_de_usos)
