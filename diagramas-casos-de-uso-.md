@@ -1,1 +1,0 @@
-![caso de uso_page-0001](https://github.com/user-attachments/assets/0f74be4d-fb7a-4788-b3f3-9bebb7d790a1)
