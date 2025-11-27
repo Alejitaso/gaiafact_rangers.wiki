@@ -1,71 +1,54 @@
-#  Documentación Principal: Sistema de Gestión GaiaFact
+# Documentación Principal: Sistema de Gestión GaiaFact
 
-¡Bienvenidos a la Wiki de GaiaFact! Aquí se encuentra la documentación técnica y funcional de la aplicación.
-
----
-
-## 1.  Estado Actual del Proyecto
-
-| Versión | Última Modificación | Estado | Enlace al Historial |
-| :--- | :--- | :--- | :--- |
-| **V1.2.0** | 24 de Noviembre, 2025 | 🟢 Producción | [Ver 'Releases'](URL_A_TU_REPOSITORIO/releases) |
-| **V1.3.0** | Próximamente | 🟡 Desarrollo | [Ver 'Branch Dev'](URL_A_TU_REPOSITORIO/tree/development) |
-
->  **NOTA IMPORTANTE:** La documentación de la V1.2.0 es la estable. Si trabajas en nuevas funcionalidades, consulta la documentación en el branch `development`.
+¡Bienvenidos a la Wiki de **GaiaFact**! Aquí se encuentra la documentación técnica y funcional del sistema de facturación electrónica.
 
 ---
 
-## 2.  Diagrama de Arquitectura General
+## 1. Estado Actual del Proyecto
 
-El sistema se basa en una arquitectura de microservicios con una puerta de enlace central (`API Gateway`).
+| Versión | Estado | Descripción |
+| :--- | :--- | :--- |
+| **V1.0** | 🟢 Finalizada | Primera versión beta presentada. |
+| **V2.0** | 🟢 Finalizada | Versión presentada como proyecto final del SENA. |
+| **V3.0** | 🟡 En Desarrollo | Implementación actual con mejoras y correcciones. |
 
-### Diagrama de Componentes
-A continuación, se muestra una vista de alto nivel de los principales componentes y sus interacciones.
+> **NOTA:** La versión activa de desarrollo corresponde a la V3.0. Las versiones anteriores sirven como referencia histórica del avance del proyecto.
 
+---
+
+## 2. Descripción General del Sistema
+
+**GaiaFact** es una plataforma moderna para la gestión completa de facturación electrónica.  
+Incluye manejo de usuarios con roles, inventario, generación y visualización de facturas, notificaciones, códigos QR y BR, registro de productos, perfil de usuario, módulo de contacto y una interfaz de inicio limpia y organizada.
+
+Su objetivo principal es ofrecer un entorno seguro, escalable y funcional para la administración de procesos de facturación.
+
+---
+
+## 3. Diagrama de Arquitectura General
+
+El sistema utiliza una arquitectura modular organizada por componentes especializados.
+
+### Diagrama de Componentes  
+A continuación, se muestra una vista general de la estructura principal del sistema:
 
 <img src="https://github.com/user-attachments/assets/f14929ce-24f7-46d7-8a1f-5a279ae5feb1" width="715" height="400" alt="Diagrama de Arquitectura">
 
-* **Servicio de Usuarios (MS-AUTH):** Maneja la autenticación y autorización.
-* **Servicio de Facturación (MS-BILLING):** Procesa la creación de facturas.
-* **Base de Datos (PostgreSQL):** Almacén principal de datos.
+---
+
+## 4. Módulos Principales del Sistema
+
+Estos son los módulos principales que el usuario puede encontrar dentro de la plataforma:
+
+- **Inicio**  
+- **Facturación**  
+- **Ver Factura**  
+- **Códigos (QR / BR)**  
+- **Registro de Usuarios y Productos**  
+- **Notificaciones**  
+- **Inventario**  
+- **Perfil**  
+- **Contacto**
 
 ---
 
-## 3.  Historias de Usuario (Funcionalidad)
-
-### Módulo: Facturación
-
-Esta tabla detalla las historias de usuario implementadas en la versión actual.
-
-| ID | Historia de Usuario | Módulo | Estado |
-| :---: | :--- | :---: | :---: |
-| HU-001 | **Como** Administrador, **quiero** poder crear una factura electrónica, **para** registrar una venta oficial. | Facturación | ✅ Implementado |
-| HU-002 | **Como** Cliente, **quiero** recibir una notificación por correo, **para** confirmar que mi factura ha sido generada. | Notificaciones | ✅ Implementado |
-| HU-003 | **Como** Administrador, **quiero** un filtro por fecha, **para** buscar facturas rápidamente. | Reportes |  En Desarrollo |
-
----
-
-## 4.  Guía de Despliegue (Para Desarrolladores)
-
-### Requisitos del Sistema
-
-| Requisito | Versión Mínima |
-| :--- | :--- |
-| Node.js | v18.x |
-| Docker | v20.10.x |
-| Base de Datos | PostgreSQL 14 |
-
-### Comandos de Instalación
-Para levantar el entorno localmente usando Docker Compose:
-
-```bash
-# 1. Clonar el repositorio
-git clone [https://github.com/Alejitaso/gaiafact.git](https://github.com/Alejitaso/gaiafact.git)
-
-# 2. Navegar al directorio del proyecto
-cd gaiafact
-
-# 3. Levantar los servicios y la base de datos
-docker-compose up -d
-
-# El servicio estará disponible en http://localhost:8080
