@@ -97,3 +97,40 @@ Incluye el diagrama general de componentes del sistema.
 [Abrir carpeta en Drive](https://drive.google.com/drive/folders/1gL8jKeFMus--IoRpi-YIvGaLA0p0ndnK)
 
 ---
+
+---
+
+## Tecnologías Utilizadas
+
+El desarrollo de GaiaFact se construyó usando una arquitectura moderna, modular y optimizada para manejar la facturación electrónica de forma ágil.
+
+### Backend
+- **Node.js** – Entorno principal del servidor.
+- **Express.js** – Framework para creación de APIs REST.
+- **PostgreSQL** – Base de datos relacional utilizada para módulos principales.
+- **MongoDB** – Base de datos NoSQL utilizada para almacenamiento complementario.
+- **Sequelize** – ORM para la gestión de modelos SQL.
+- **Mongoose** – ODM para bases de datos MongoDB.
+- **JWT (JSON Web Tokens)** – Sistema de autenticación y manejo de sesiones por roles.
+
+### Frontend
+- **HTML5, CSS3 y JavaScript** – Base de toda la interfaz.
+- **Bootstrap** – Diseño responsivo y componentes visuales.
+- **SweetAlert2** – Alertas modernas dentro de la plataforma.
+- **Fetch API** – Comunicación del frontend con los servicios backend.
+
+### Integraciones y Servicios
+- **Integración DIAN (Simulada)** – Flujo completo para validar facturación electrónica.
+- **Nodemailer** – Envío automático de correos informativos a los clientes.
+- **QR y Barras (BR Code)** – Generación y visualización dentro de la factura.
+
+### Pruebas y Documentación
+- **Postman** – Validación, documentación y pruebas de todos los endpoints del sistema.
+- **Colecciones Postman** – Utilizadas para probar login, roles, CRUDs y simulación de envíos a la DIAN.
+
+### DevOps / Entorno
+- **Docker & Docker Compose** – Levantamiento del entorno de forma rápida.
+- **GitHub** – Control de versiones, wiki y documentación del proyecto.
+- **Railway** – Despliegue del backend en entornos online.
+
+---
