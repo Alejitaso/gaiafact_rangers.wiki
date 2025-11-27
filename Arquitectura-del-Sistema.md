@@ -91,6 +91,10 @@ Contiene los diagramas de secuencia por cada flujo del sistema.
 ## Diagrama de Componentes
 Incluye el diagrama general de componentes del sistema.
 
-- **diagrama de componentes.pdf** – Documento PDF con el diagrama.
+- **diagrama de componentes**
+
+<br>
+
+
 
 ---
