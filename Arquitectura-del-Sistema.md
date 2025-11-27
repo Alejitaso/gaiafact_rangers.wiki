@@ -56,7 +56,35 @@ Incluye todos los diagramas de actividades del sistema.
 ## Diagramas de Secuencia
 Contiene los diagramas de secuencia por cada flujo del sistema.
 
-- **/Diagramas de secuencia** (archivos e imágenes)
+- **Diagrama de secuencia 1 SuperAdmin**
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/f3e8c1e6-40f8-4197-b60d-0b24e13368f3" width="900" alt="Diagrama de Secuencia 1 SuperAdmin">
+
+---
+
+- **Diagrama de secuencia 2 Administrador**
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/d45719be-db0e-4cc2-9573-50f9a4eb4903" width="900" alt="Diagrama de Secuencia 2 Administrador">
+
+---
+
+- **Diagrama de secuencia 3 Usuario**
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/6765f2c1-921c-437a-8a84-08ecdf46d2e1" width="900" alt="Diagrama de Secuencia 3 Usuario">
+
+---
+
+- **Diagrama de secuencia 4 Cliente**
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/9079d6b1-3966-444b-b104-7f5060510cd1" width="900" alt="Diagrama de Secuencia 4 Cliente">
 
 ---
 
