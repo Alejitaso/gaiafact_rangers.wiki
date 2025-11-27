@@ -11,13 +11,7 @@ Carpeta destinada exclusivamente para el diagrama de clases del proyecto.
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/0dddc430-c8b5-4a70-817b-cc7c8f94fcca" width="900" alt="Diagrama de Clases 1">
-
----
-
-<br><br>
-
-<img src="https://github.com/user-attachments/assets/a5ca5b23-e301-4f30-b5b2-3a06e776113d" width="900" alt="Diagrama de Clases 2">
+<img src="https://github.com/user-attachments/assets/a5ca5b23-e301-4f30-b5b2-3a06e776113d" width="900" alt="Diagrama de Clases 1">
 
 - ### Ver diagramas de Clases en PDF
 
