@@ -107,15 +107,12 @@ El desarrollo de GaiaFact se construyó usando una arquitectura moderna, modular
 ### Backend
 - **Node.js** – Entorno principal del servidor.
 - **Express.js** – Framework para creación de APIs REST.
-- **PostgreSQL** – Base de datos relacional utilizada para módulos principales.
 - **MongoDB** – Base de datos NoSQL utilizada para almacenamiento complementario.
-- **Sequelize** – ORM para la gestión de modelos SQL.
 - **Mongoose** – ODM para bases de datos MongoDB.
 - **JWT (JSON Web Tokens)** – Sistema de autenticación y manejo de sesiones por roles.
 
 ### Frontend
-- **HTML5, CSS3 y JavaScript** – Base de toda la interfaz.
-- **Bootstrap** – Diseño responsivo y componentes visuales.
+- **HTML, CSS y JavaScript** – Base de toda la interfaz.
 - **SweetAlert2** – Alertas modernas dentro de la plataforma.
 - **Fetch API** – Comunicación del frontend con los servicios backend.
 
@@ -129,8 +126,8 @@ El desarrollo de GaiaFact se construyó usando una arquitectura moderna, modular
 - **Colecciones Postman** – Utilizadas para probar login, roles, CRUDs y simulación de envíos a la DIAN.
 
 ### DevOps / Entorno
-- **Docker & Docker Compose** – Levantamiento del entorno de forma rápida.
 - **GitHub** – Control de versiones, wiki y documentación del proyecto.
 - **Railway** – Despliegue del backend en entornos online.
+- **Sendgrid** - Para el envío de correos electrónicos
 
 ---
