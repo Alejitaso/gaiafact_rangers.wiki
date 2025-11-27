@@ -52,3 +52,40 @@ Estos son los módulos principales que el usuario puede encontrar dentro de la p
 
 ---
 
+---
+
+## 5. Alcance del Proyecto
+
+El sistema GaiaFact fue desarrollado como una solución completa para la gestión de facturación electrónica dentro del entorno académico del SENA. Aunque no se implementará en un entorno productivo real, el proyecto está construido siguiendo buenas prácticas y simulando procesos oficiales como la integración con la DIAN.
+
+### Incluye
+
+- **Gestión de usuarios y clientes**  
+  Registro, edición y control de roles (Administrador, SuperAdmin, Usuario regular).  
+  Incluye la administración de clientes con creación y edición de información.
+
+- **Facturación electrónica**  
+  Creación, edición, consulta y validación de facturas con cálculo automático de impuestos.
+
+- **Integración en tiempo real con la DIAN (simulada)**  
+  Flujo completo de validación simulada para replicar el proceso oficial de la DIAN y asegurar que la factura pueda ser enviada, validada y retornada en el menor tiempo posible.
+
+- **Gestión de productos y servicios**  
+  Registro, actualización y control básico del inventario.
+
+- **Notificaciones por correo**  
+  Envío automático al cliente cuando se genera una factura.
+
+- **Panel de administración**  
+  Visualización general del sistema y herramientas de control para administradores.
+
+- **Control de accesos según rol**  
+  Las vistas y acciones disponibles cambian dinámicamente dependiendo del rol asignado.
+
+- **Subida de imágenes al carrusel del Home**  
+  Gestión visual del contenido principal desde el módulo de administración.
+
+- **Diseño responsive adaptado a dispositivos móviles**  
+  La plataforma está optimizada para ajustarse correctamente a las pantallas de teléfonos y garantizar una experiencia fluida.
+
+---
