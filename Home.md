@@ -82,7 +82,7 @@ El sistema GaiaFact fue desarrollado como una solución completa para la gestió
 - **Control de accesos según rol**  
   Las vistas y acciones disponibles cambian dinámicamente dependiendo del rol asignado.
 
-- **Subida de imágenes al carrusel del Home**  
+- **Subida de imágenes al carrusel del Inicio**  
   Gestión visual del contenido principal desde el módulo de administración.
 
 - **Diseño responsive adaptado a dispositivos móviles**  
