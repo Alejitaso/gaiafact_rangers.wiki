@@ -29,7 +29,7 @@ Carpeta destinada exclusivamente para el diagrama de clases del proyecto.
 ## Diagramas de Actividades
 Incluye todos los diagramas de actividades del sistema.
 
-- **diagramas de actividades**
+- **diagrama de actividad 1 Admin**
 
 <br>
 
@@ -37,11 +37,15 @@ Incluye todos los diagramas de actividades del sistema.
 
 ---
 
+- **diagrama de actividad 2 Cliente**
+
 <br><br>
 
 <img src="https://github.com/user-attachments/assets/9ba4abbf-0316-4006-91fc-b495bbd39c17" width="900" alt="Diagrama de Actividades 2 (Cliente)">
 
 ---
+
+- **diagrama de actividad 3 Usuario**
 
 <br><br>
 
