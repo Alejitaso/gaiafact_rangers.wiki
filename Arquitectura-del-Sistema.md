@@ -60,7 +60,7 @@ Contiene los diagramas de secuencia por cada flujo del sistema.
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/f3e8c1e6-40f8-4197-b60d-0b24e13368f3" width="900" alt="Diagrama de Secuencia 1 SuperAdmin">
+<img src="https://github.com/user-attachments/assets/78410e1f-8914-4606-a5ac-44719cbda5ad" width="900" alt="Diagrama de Secuencia 1 SuperAdmin">
 
 ---
 
@@ -68,7 +68,7 @@ Contiene los diagramas de secuencia por cada flujo del sistema.
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/d45719be-db0e-4cc2-9573-50f9a4eb4903" width="900" alt="Diagrama de Secuencia 2 Administrador">
+<img src="https://github.com/user-attachments/assets/8af5311d-f283-4093-8b9e-d36e684dc09b" width="900" alt="Diagrama de Secuencia 2 Administrador">
 
 ---
 
@@ -76,7 +76,7 @@ Contiene los diagramas de secuencia por cada flujo del sistema.
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/6765f2c1-921c-437a-8a84-08ecdf46d2e1" width="900" alt="Diagrama de Secuencia 3 Usuario">
+<img src="https://github.com/user-attachments/assets/667f85fb-b538-4c13-95aa-a66fe4766ea8" width="900" alt="Diagrama de Secuencia 3 Usuario">
 
 ---
 
@@ -84,7 +84,7 @@ Contiene los diagramas de secuencia por cada flujo del sistema.
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/9079d6b1-3966-444b-b104-7f5060510cd1" width="900" alt="Diagrama de Secuencia 4 Cliente">
+<img src="https://github.com/user-attachments/assets/af5eac8b-c8e2-4cd5-824d-b4df38bce58f" width="900" alt="Diagrama de Secuencia 4 Cliente">
 
 ---
 
