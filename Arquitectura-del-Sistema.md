@@ -7,7 +7,7 @@ Esta sección contiene todos los diagramas realizados para el proyecto, organiza
 ## Diagramas de Clases
 Carpeta destinada exclusivamente para el diagrama de clases del proyecto.
 
-- **/diagramas de clases**
+- **diagramas de clases**
 
 <br>
 
