@@ -29,7 +29,23 @@ Carpeta destinada exclusivamente para el diagrama de clases del proyecto.
 ## Diagramas de Actividades
 Incluye todos los diagramas de actividades del sistema.
 
-- **/diagramas de actividades** (archivos e imágenes)
+- **diagramas de actividades**
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/c2d9d4ce-8d5f-40ac-93bc-4ea18c845e2a" width="900" alt="Diagrama de Actividades 1 (Admin)">
+
+---
+
+<br><br>
+
+<img src="https://github.com/user-attachments/assets/9ba4abbf-0316-4006-91fc-b495bbd39c17" width="900" alt="Diagrama de Actividades 2 (Cliente)">
+
+---
+
+<br><br>
+
+<img src="https://github.com/user-attachments/assets/9be7dc55-b2f5-49e4-b8c3-504ceb18b5da" width="900" alt="Diagrama de Actividades 3 (Usuario)">
 
 ---
 
