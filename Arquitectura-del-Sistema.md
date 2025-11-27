@@ -1,4 +1,4 @@
-# Diagramas
+# Diagramas Generales
 
 Esta sección contiene todos los diagramas realizados para el proyecto, organizados por tipo.
 
@@ -19,7 +19,7 @@ Carpeta destinada exclusivamente para el diagrama de clases del proyecto.
 
 <img src="https://github.com/user-attachments/assets/a5ca5b23-e301-4f30-b5b2-3a06e776113d" width="900" alt="Diagrama de Clases 2">
 
-- ### 📄 Ver diagramas de Clases en PDF
+- ### Ver diagramas de Clases en PDF
 
 [Abrir carpeta en Drive](https://drive.google.com/drive/folders/1nGAtwpzlQKMyEcr2u97wfzAIJFy4xUEP)
 
@@ -99,6 +99,7 @@ Incluye el diagrama general de componentes del sistema.
 
 <br>
 
+- ### Ver diagrama de Componentes en PDF
 [Abrir carpeta en Drive](https://drive.google.com/drive/folders/1gL8jKeFMus--IoRpi-YIvGaLA0p0ndnK)
 
 ---
