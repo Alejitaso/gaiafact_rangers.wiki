@@ -1,6 +1,7 @@
 
-|#HU01 Recuperar contraseña|
-| **Número:** |1| **Usuario:** |  |
+| HU01 Recuperar contraseña |
+|------------|
+| **Número: 1** | 1 | **Usuario:** |  |
 |------------|--|--------------|--|
 | **Nombre de historia:** |  |
 |-------------------------|--|
