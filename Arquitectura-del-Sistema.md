@@ -4,16 +4,16 @@ Esta sección contiene todos los diagramas realizados para el proyecto, organiza
 
 ---
 
-## Diagramas de Clases
+## Diagrama de Clases
 Carpeta destinada exclusivamente para el diagrama de clases del proyecto.
 
-- **diagramas de clases**
+- **diagrama de clases**
 
 <br>
 
 <img src="https://github.com/user-attachments/assets/a5ca5b23-e301-4f30-b5b2-3a06e776113d" width="900" alt="Diagrama de Clases 1">
 
-- ### Ver diagramas de Clases en PDF
+- ### Ver diagrama de Clases en PDF
 
 [Abrir carpeta en Drive](https://drive.google.com/drive/folders/1nGAtwpzlQKMyEcr2u97wfzAIJFy4xUEP)
 
