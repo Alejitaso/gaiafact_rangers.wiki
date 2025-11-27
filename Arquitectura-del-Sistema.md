@@ -95,6 +95,6 @@ Incluye el diagrama general de componentes del sistema.
 
 <br>
 
-
+<img src="https://github.com/user-attachments/assets/f14929ce-24f7-46d7-8a1f-5a279ae5feb1" width="715" height="400" alt="Diagrama de Arquitectura">
 
 ---
