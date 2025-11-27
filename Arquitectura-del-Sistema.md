@@ -60,7 +60,7 @@ Contiene los diagramas de secuencia por cada flujo del sistema.
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/78410e1f-8914-4606-a5ac-44719cbda5ad" width="900" height="400" alt="Diagrama de Secuencia 1 SuperAdmin">
+<img src="https://github.com/user-attachments/assets/78410e1f-8914-4606-a5ac-44719cbda5ad" width="900" height="800" alt="Diagrama de Secuencia 1 SuperAdmin">
 
 ---
 
@@ -68,7 +68,7 @@ Contiene los diagramas de secuencia por cada flujo del sistema.
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/8af5311d-f283-4093-8b9e-d36e684dc09b" width="900" height="400" alt="Diagrama de Secuencia 2 Administrador">
+<img src="https://github.com/user-attachments/assets/8af5311d-f283-4093-8b9e-d36e684dc09b" width="900" height="800" alt="Diagrama de Secuencia 2 Administrador">
 
 ---
 
