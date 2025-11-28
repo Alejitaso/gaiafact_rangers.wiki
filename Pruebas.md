@@ -31,7 +31,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-## 2.1 Inicio
+### 2.1 Inicio
 
 ### **CP-001: Visualización del Carrusel de Fotos**
 
@@ -48,7 +48,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-## 2.2 Ffacturación
+### 2.2 Facturación
 
 ### **CP-002: Generar Nueva Factura**
 
@@ -100,7 +100,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-## 2.3 Ver Factura
+### 2.3 Ver Factura
 
 ### **CP-005: Consultar Todas las Facturas**
 
@@ -141,7 +141,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-## 2.4 Códigos
+### 2.4 Códigos
 
 ### **CP-008: Generar Código de Barras (BR)**
 
@@ -168,7 +168,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-## 2.5 Registro
+### 2.5 Registro
 
 ### **CP-010: Registrar Nuevo Usuario**
 
@@ -190,7 +190,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-## 2.6 NOTIFICACIONES
+### 2.6 NOTIFICACIONES
 
 ### **CP-013: Visualizar Notificaciones**
 
@@ -202,24 +202,24 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-## 2.7 Inventario
+### 2.7 Inventario
 
 Incluye casos CP-014 al CP-018  
 (Todo igual como en el documento original)
 
 ---
 
-## 2.8 Perfil
+### 2.8 Perfil
 Incluye CP-019, CP-020, CP-021
 
 ---
 
-## 2.9 Contacto
+### 2.9 Contacto
 Incluye CP-022
 
 ---
 
-## 2.10 Cerrar Sesión
+### 2.10 Cerrar Sesión
 Incluye CP-023
 
 ---
