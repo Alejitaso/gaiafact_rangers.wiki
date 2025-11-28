@@ -249,7 +249,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 3    | Revisar contenido de notificación | Información clara y completa         |
 | 4    | Hacer clic en una notificación   | Se puede ver el detalle completo     |
 
-**Criterio de aceptación:** Las notificaciones se visualizan con información clara.
+**Criterio:** Las notificaciones se visualizan con información clara.
 
 ---
 
@@ -265,7 +265,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 2    | Verificar información      | Código, nombre, precio, cantidad visibles     |
 | 3    | Revisar orden de productos | Productos organizados correctamente           |
 
-**Criterio de aceptación:** Todo el inventario se visualiza con información completa.
+**Criterio:** Todo el inventario se visualiza con información completa.
 
 ---
 
@@ -282,7 +282,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 5    | Guardar cambios                  | Producto actualizado                    |
 | 6    | Verificar en inventario          | Cambios reflejados correctamente        |
 
-**Criterio de aceptación:** Los productos se pueden modificar y los cambios se guardan.
+**Criterio:** Los productos se pueden modificar y los cambios se guardan.
 
 ---
 
@@ -298,7 +298,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 4    | Guardar producto                         | Producto añadido al inventario     |
 | 5    | Verificar en listado                     | Nuevo producto aparece             |
 
-**Criterio de aceptación:** Se pueden agregar productos desde la sección de inventario.
+**Criterio:** Se pueden agregar productos desde la sección de inventario.
 
 ---
 
@@ -312,7 +312,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 2    | Clic en "Actualizar Lista" | Sistema recarga el inventario           |
 | 3    | Verificar cambios recientes| Nuevos datos se reflejan                |
 
-**Criterio de aceptación:** La lista se actualiza mostrando información reciente.
+**Criterio:** La lista se actualiza mostrando información reciente.
 
 ---
 
@@ -328,7 +328,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 4    | Confirmar eliminación       | Producto eliminado                  |
 | 5    | Verificar listado           | Producto ya no aparece              |
 
-**Criterio de aceptación:** Los productos se eliminan correctamente del sistema.
+**Criterio:** Los productos se eliminan correctamente del sistema.
 
 ---
 
@@ -344,7 +344,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 2    | Verificar datos           | Nombre, email, rol visibles            |
 | 3    | Revisar opciones          | Puede editar su información            |
 
-**Criterio de aceptación:** Los usuarios pueden ver su perfil completo.
+**Criterio:** Los usuarios pueden ver su perfil completo.
 
 ---
 
@@ -361,7 +361,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 5    | Guardar cambios                   | Usuario actualizado                      |
 | 6    | Verificar cambios                 | Información modificada correctamente     |
 
-**Criterio de aceptación:** El superadmin puede ver y modificar información de todos los usuarios.
+**Criterio:** El superadmin puede ver y modificar información de todos los usuarios.
 
 ---
 
@@ -375,7 +375,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 2    | Acceder a "Perfil"              | Solo su perfil es visible                 |
 | 3    | Intentar acceder a otros perfiles | No hay opción para ver otros usuarios   |
 
-**Criterio de aceptación:** Usuarios no admin no tienen acceso a perfiles ajenos.
+**Criterio:** Usuarios no admin no tienen acceso a perfiles ajenos.
 
 ---
 
@@ -393,7 +393,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 4    | Verificar dirección        | Dirección completa visible           |
 | 5    | Clic nuevamente en contacto | El texto se oculta (toggle)         |
 
-**Criterio de aceptación:** La información se muestra completa y con opción de ocultar/mostrar.
+**Criterio:** La información se muestra completa y con opción de ocultar/mostrar.
 
 ---
 
@@ -411,7 +411,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 4    | Intentar acceder a secciones  | Acceso bloqueado sin autenticación                 |
 | 5    | Botón "atrás" navegador       | No permite volver a páginas autenticadas           |
 
-**Criterio de aceptación:** No se puede acceder sin autenticación después de cerrar sesión.
+**Criterio:** No se puede acceder sin autenticación después de cerrar sesión.
 
 ---
 
@@ -429,7 +429,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 4    | Agregar producto a factura               | Producto añadido                     |
 | 5    | Generar factura                          | Factura creada                       |
 
-**Criterio de aceptación:** El flujo completo funciona sin errores.
+**Criterio:** El flujo completo funciona sin errores.
 
 ---
 
@@ -444,7 +444,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 3    | Agregar producto modificado           | Nuevo precio se refleja                  |
 | 4    | Verificar cálculos                    | Totales correctos                        |
 
-**Criterio de aceptación:** Los cambios se reflejan inmediatamente.
+**Criterio:** Los cambios se reflejan inmediatamente.
 
 ---
 
@@ -461,7 +461,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 3    | Buscar factura                 | Búsqueda fácil de localizar                |
 | 4    | Navegar entre secciones        | Menús claros y accesibles                  |
 
-**Criterio de aceptación:** Cualquier usuario puede operar sin instrucciones.
+**Criterio:** Cualquier usuario puede operar sin instrucciones.
 
 ---
 
@@ -476,7 +476,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 3    | Crear factura           | Proceso funcional                          |
 | 4    | Ver facturas en tablet  | Lectura correcta                           |
 
-**Criterio de aceptación:** Funciona correctamente en diferentes dispositivos.
+**Criterio:** Funciona correctamente en diferentes dispositivos.
 
 ---
 
@@ -512,7 +512,7 @@ Cada defecto debe incluir:
 
 ---
 
-## 6. Criterios de Aceptación General
+### 6. Criterios de Aceptación General
 Para considerar el sistema listo para producción:
 
 - Todas las funcionalidades principales operan correctamente  
@@ -525,7 +525,7 @@ Para considerar el sistema listo para producción:
 
 ---
 
-## 7. Recursos Necesarios
+### 7. Recursos Necesarios
 
 **7.1 Equipo**
 - 1 Líder de pruebas  
