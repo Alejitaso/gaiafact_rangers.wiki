@@ -416,7 +416,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-### 3. Pruebas de Integración
+## 3. Pruebas de Integración
 
 **CP-024: Crear Producto y Facturar**
 
@@ -449,7 +449,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-### 4. Pruebas de Usabilidad
+## 4. Pruebas de Usabilidad
 
 **CP-026: Navegación Intuitiva**
 
@@ -481,7 +481,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-### 5. Gestión de Defectos
+## 5. Gestión de Defectos
 
 **5.1 Clasificación de Defectos**
 
@@ -513,7 +513,7 @@ Cada defecto debe incluir:
 
 ---
 
-### 6. Criterios de Aceptación General
+## 6. Criterios de Aceptación General
 Para considerar el sistema listo para producción:
 
 - Todas las funcionalidades principales operan correctamente  
@@ -526,7 +526,7 @@ Para considerar el sistema listo para producción:
 
 ---
 
-### 7. Recursos Necesarios
+## 7. Recursos Necesarios
 
 **7.1 Equipo**
 - 1 Líder de pruebas  
