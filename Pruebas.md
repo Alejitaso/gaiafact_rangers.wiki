@@ -117,6 +117,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 4 | Abrir factura | Detalles visibles |
 
 **Criterio:** Todas las facturas se visualizan correctamente en el listado.
+
 ---
 
 **CP-006: Buscar Factura por Número**
