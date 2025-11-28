@@ -67,7 +67,7 @@ npm install
 
 cd frontend
 npm install
-exit
+```
 
 ---
 
@@ -79,7 +79,7 @@ exit
 PORT=4000 Frontend
 PORT=3000 Backend
 MONGO_URI=mongodb://localhost:27017/facturacion
-exit
+```
 ---
 
 ## 9. Base de datos MongoDB
