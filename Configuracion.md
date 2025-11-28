@@ -49,8 +49,96 @@ git clone https://github.com/Alejitaso/gaiafact.git
 
 
 ### Para entrar al proyecto:
-cd gaiafact
+
+cd gaiafact_rangers
 
 ---
 
-## 4. 
+<br>
+
+```bash
+
+### Instalación y Dependencias
+
+### Backend:
+
+cd backend
+npm install
+
+
+### Frontend:
+
+cd frontend
+npm install
+
+
+---
+
+<br>
+
+## 8. Configuracion de Varibales de Entorno
+
+```bash
+
+PORT=4000 Frontend
+PORT=3000 Backend
+MONGO_URI=mongodb://localhost:27017/facturacion
+
+---
+
+## 9. Base de datos MongoDB
+
+El proyecto utiliza MongoDB como base de datos principal.
+
+Puedes usar:
+
+MongoDB local instalado en tu PC
+
+Para iniciar MongoDB local:
+
+```bash
+mongod
+
+
+La base de datos se creará automáticamente cuando el backend empiece a recibir datos.
+
+---
+
+
+## 10. Pruebas de API con Postman
+
+Utilizamos Postman para probar todos los endpoints del backend.
+
+Si tu repositorio tiene una colección, puedes importarla desde la carpeta postman/.
+Si no, puedes crear tus propias pruebas:
+
+- Registro de usuario
+
+- Login
+
+- CRUD de productos
+
+- CRUD de facturación
+
+- Roles y permisos
+
+- Generación y consulta de facturas
+
+---
+
+## 11. Verificación final del entorno
+
+Antes de empezar a trabajar, asegúrate de que:
+
+- El backend esté ejecutándose sin errores.
+
+- El frontend cargue correctamente.
+
+- MongoDB esté activo y accesible.
+
+- Las rutas del backend respondan correctamente (probadas con Postman).
+
+- La comunicación frontend → backend → base de datos funcione.
+
+Con esto ya esta el entorno de desarrollo del proyecto listo y funcionando al 100%.
+
