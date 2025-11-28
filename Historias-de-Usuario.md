@@ -81,3 +81,14 @@
 | **Programador responsable:** |Valentina Tapasco |
 | **Descripción:** | El sistema permitirá a los usuarios enviar una copia de la factura  seleccionada directamente a su <br>correo electrónico registrado. La funcionalidad permitirá consultar el número de factura y reenviarla de forma rápida y segura.|
 | **Validación:** |- Todos los usuarios pueden enviar facturas al correo, pero únicamente al correo con <br> el que fue registrada la factura.<br>- Los clientes solo pueden enviar sus propias facturas.<br>- Administradores, Super Administradores y Usuarios pueden enviar todas las facturas, <br>siempre al correo asociado a cada factura.<br>- El sistema confirma el envío exitoso de la factura.|
+
+# HU008 generar códigos de barras
+|| | |
+|--------|------|---------|
+|**Número:**| **Usuario:** ||
+| **Nombre de historia:** | |
+| **Prioridad en negocio:**|alta| **Riesgo en desarrollo:** medio|
+| **Puntos estimados:** | 5| **Iteración asignada:** Fase 2 | 
+| **Programador responsable:** |Alejandro Alzate|
+| **Descripción:** | |
+| **Validación:** ||
