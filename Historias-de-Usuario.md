@@ -20,9 +20,22 @@
 | **Puntos estimados:** | 3 | **Iteración asignada:** | 
 | **Programador responsable:** | Lisseth Soto |
 | **Descripción:** | Los usuarios podrán iniciar sesión  proporcionando <br>  su correo electrónico y su contraseña vigente <br> (temporal o restablecida), con el fin de acceder a las <br>  funcionalidades del sistema de manera segura.|
-| **Validación:** ||
+| **Validación:** |todos los usuarios registrados <br> pueden ingresar con <br> su correo electronico y contraseña|
 
-# HU003
+# HU003 Crear factura
+|| | |
+|--------|------|---------|
+|**Número: 3**| **Usuario:** |administradores , Usuario |
+| **Nombre de historia:** | |
+| **Prioridad en negocio:** | Alta| **Riesgo en desarrollo:** Alta  |
+| **Puntos estimados:** | 8 | **Iteración asignada:** | 
+| **Programador responsable:** | Alejandro Alzate  |
+| **Descripción:** | El administrador quiere registrar una nueva factura|
+| **Validación:** | |
+
+
+
+# HU004 ver lista de facturas
 || | |
 |--------|------|---------|
 |**Número:**| **Usuario:** | |
@@ -35,7 +48,7 @@
 
 
 
-# HU004
+# HU005 registro de usuario 
 || | |
 |--------|------|---------|
 |**Número:**| **Usuario:** | |
@@ -47,8 +60,7 @@
 | **Validación:** ||
 
 
-
-# HU005
+# HU006 registro de producto
 || | |
 |--------|------|---------|
 |**Número:**| **Usuario:** | |
@@ -56,5 +68,16 @@
 | **Prioridad en negocio:** | | **Riesgo en desarrollo:**  |
 | **Puntos estimados:** |  | **Iteración asignada:** | 
 | **Programador responsable:** |  |
+| **Descripción:** | |
+| **Validación:** ||
+
+# HU007 enviar factura al correo
+|| | |
+|--------|------|---------|
+|**Número:**| **Usuario:** | |
+| **Nombre de historia:** | |
+| **Prioridad en negocio:**| | **Riesgo en desarrollo:**|
+| **Puntos estimados:** |  | **Iteración asignada:** | 
+| **Programador responsable:** | |
 | **Descripción:** | |
 | **Validación:** ||
