@@ -72,7 +72,7 @@ npm install
 ---
 
 
-## 8. Configuración de Variables de Entorno
+## 4. Configuración de Variables de Entorno
 
 ```bash
 
@@ -82,7 +82,7 @@ MONGO_URI=mongodb://localhost:27017/facturacion
 ```
 ---
 
-## 9. Base de datos MongoDB
+## 5. Base de datos MongoDB
 
 El proyecto utiliza MongoDB como base de datos principal.
 
@@ -95,7 +95,7 @@ La base de datos se creará automáticamente cuando el backend empiece a recibir
 ---
 
 
-## 10. Pruebas de API con Postman
+## 6. Pruebas de API con Postman
 
 Utilizamos Postman para probar todos los endpoints del backend.
 
@@ -116,7 +116,7 @@ Si no, puede crear sus propias pruebas:
 
 ---
 
-## 11. Verificación final del entorno
+## 7. Verificación final del entorno
 
 Antes de empezar a trabajar, asegúrate de que:
 
