@@ -31,7 +31,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-# 2.1 INICIO
+## 2.1 Inicio
 
 ### **CP-001: Visualización del Carrusel de Fotos**
 
@@ -48,7 +48,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-# 2.2 FACTURACIÓN
+## 2.2 Ffacturación
 
 ### **CP-002: Generar Nueva Factura**
 
@@ -100,7 +100,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-# 2.3 VER FACTURA
+## 2.3 Ver Factura
 
 ### **CP-005: Consultar Todas las Facturas**
 
@@ -141,7 +141,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-# 2.4 CÓDIGOS
+## 2.4 Códigos
 
 ### **CP-008: Generar Código de Barras (BR)**
 
@@ -168,7 +168,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-# 2.5 REGISTRO
+## 2.5 Registro
 
 ### **CP-010: Registrar Nuevo Usuario**
 
@@ -190,7 +190,7 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-# 2.6 NOTIFICACIONES
+## 2.6 NOTIFICACIONES
 
 ### **CP-013: Visualizar Notificaciones**
 
@@ -202,39 +202,39 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-# 2.7 INVENTARIO
+## 2.7 Inventario
 
 Incluye casos CP-014 al CP-018  
 (Todo igual como en el documento original)
 
 ---
 
-# 2.8 PERFIL  
+## 2.8 Perfil
 Incluye CP-019, CP-020, CP-021
 
 ---
 
-# 2.9 CONTACTO  
+## 2.9 Contacto
 Incluye CP-022
 
 ---
 
-# 2.10 CERRAR SESIÓN  
+## 2.10 Cerrar Sesión
 Incluye CP-023
 
 ---
 
-# 3. Pruebas de Integración  
+## 3. Pruebas de Integración  
 Incluye CP-024 y CP-025
 
 ---
 
-# 4. Pruebas de Usabilidad  
+## 4. Pruebas de Usabilidad  
 Incluye CP-026 y CP-027
 
 ---
 
-# 5. Gestión de Defectos
+## 5. Gestión de Defectos
 
 ### **5.1 Clasificación**
 - Crítico  
@@ -254,7 +254,7 @@ Debe incluir:
 
 ---
 
-#  6. Criterios de Aceptación General
+##  6. Criterios de Aceptación General
 Para dar el sistema como aprobado:  
 - No hay defectos críticos  
 - Funcionalidades principales operativas  
@@ -264,7 +264,7 @@ Para dar el sistema como aprobado:
 
 ---
 
-# 7. Recursos Necesarios
+## 7. Recursos Necesarios
 
 ### **7.1 Equipo**
 - 1 Líder de pruebas  
