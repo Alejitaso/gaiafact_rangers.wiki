@@ -6,9 +6,11 @@ Sistema de Facturación Electrónica
 ## 1. Introducción
 
 **1.1 Propósito**
+
 Este documento establece el plan de pruebas para el sistema GaiaFact de facturación electrónica, con el objetivo de validar que todas las funcionalidades del sistema funcionen correctamente antes de su implementación final.
 
 **1.2 Alcance**
+
 El plan cubre las siguientes secciones del sistema:
 
 - Inicio (Carrusel de fotos)
