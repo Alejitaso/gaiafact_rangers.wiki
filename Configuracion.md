@@ -1,6 +1,6 @@
 # Configuración del Proyecto
 
-En esta sección se encuentra todo lo necesario para preparar tu entorno de trabajo y ejecutar GaiaFact correctamente.
+En esta sección se encuentra todo lo necesario para preparar su entorno de trabajo y ejecutar GaiaFact correctamente.
 
 ---
 
@@ -32,11 +32,11 @@ Estos son los requisitos mínimos recomendados para que GaiaFact funcione sin pr
 
 ## 2. Requisitos Previos del Proyecto
 
-Antes de clonar y ejecutar GaiaFact, asegúrate de contar con:
+Antes de clonar y ejecutar GaiaFact, asegúrese de contar con:
 
 - Git configurado con tu usuario.
 - Acceso al repositorio en GitHub.
-- Permisos de ejecución para scripts según tu sistema operativo.
+- Permisos de ejecución para scripts según su sistema operativo.
 
 ---
 
@@ -48,15 +48,12 @@ Clonar GaiaFact desde GitHub:
 git clone https://github.com/Alejitaso/gaiafact.git
 
 
+
 ### Para entrar al proyecto:
 
 cd gaiafact_rangers
 
----
 
-<br>
-
-```bash
 
 ### Instalación y Dependencias
 
@@ -71,12 +68,12 @@ npm install
 cd frontend
 npm install
 
+exit
 
 ---
 
-<br>
 
-## 8. Configuracion de Varibales de Entorno
+## 8. Configuración de Variables de Entorno
 
 ```bash
 
@@ -84,21 +81,16 @@ PORT=4000 Frontend
 PORT=3000 Backend
 MONGO_URI=mongodb://localhost:27017/facturacion
 
+exit
 ---
 
 ## 9. Base de datos MongoDB
 
 El proyecto utiliza MongoDB como base de datos principal.
 
-Puedes usar:
+Puede usar:
 
 MongoDB local instalado en tu PC
-
-Para iniciar MongoDB local:
-
-```bash
-mongod
-
 
 La base de datos se creará automáticamente cuando el backend empiece a recibir datos.
 
@@ -109,8 +101,8 @@ La base de datos se creará automáticamente cuando el backend empiece a recibir
 
 Utilizamos Postman para probar todos los endpoints del backend.
 
-Si tu repositorio tiene una colección, puedes importarla desde la carpeta postman/.
-Si no, puedes crear tus propias pruebas:
+Si su repositorio tiene una colección, puede importarla desde la carpeta postman/.
+Si no, puede crear sus propias pruebas:
 
 - Registro de usuario
 
