@@ -24,7 +24,8 @@ El plan cubre las siguientes secciones del sistema:
 - Contacto
 - Cerrar Sesión
 
-### **1.3 Objetivo**
+**1.3 Objetivo**
+
 Verificar que todas las funcionalidades del sistema operen correctamente y que el usuario pueda realizar todas las tareas sin problemas.
 
 ---
@@ -33,9 +34,9 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 
 ---
 
-### 2.1 Inicio
+**2.1 Inicio**
 
-### **CP-001: Visualización del Carrusel de Fotos**
+**CP-001: Visualización del Carrusel de Fotos**
 
 **Objetivo:** Verificar que el carrusel de fotos se muestra correctamente en la página de inicio.
 
@@ -46,15 +47,15 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 3 | Esperar cambio automático | Imágenes cambian automáticamente |
 | 4 | Usar controles | Permite avanzar/retroceder |
 
-**Criterio de aceptación:** El carrusel funciona correctamente.
+**Criterio de aceptación:** El carrusel muestra las imágenes y cambia automáticamente.
 
 ---
 
-### 2.2 Facturación
+**2.2 Facturación**
 
-### **CP-002: Generar Nueva Factura**
+**CP-002: Generar Nueva Factura**
 
-**Objetivo:** Verificar creación de una factura.
+**Objetivo:** Verificar que se puede crear una nueva factura correctamente.
 
 | Paso | Acción | Resultado Esperado |
 |------|--------|----------------------|
@@ -66,13 +67,13 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 6 | Guardar factura | Factura creada |
 | 7 | Ver PDF | PDF generado |
 
-**Criterio de aceptación:** La factura se genera correctamente.
+**Criterio de aceptación:** La factura se genera correctamente con todos sus datos y archivos asociados.
 
 ---
 
-### **CP-003: Agregar Factura**
+**CP-003: Agregar Factura**
 
-**Objetivo:** Validar agregación manual de facturas.
+**Objetivo:** Validar que se pueden agregar facturas al sistema.
 
 | Paso | Acción | Resultado Esperado |
 |------|--------|----------------------|
@@ -82,13 +83,13 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 4 | Guardar | Factura agregada |
 | 5 | Ver numeración | Consecutiva correcta |
 
-**Criterio:** Facturas agregadas correctamente.
+**Criterio:** Las facturas se agregan correctamente al sistema.
 
 ---
 
-### **CP-004: Cancelar Factura**
+**CP-004: Cancelar Factura**
 
-**Objetivo:** Validar cancelación.
+**Objetivo:** Verificar que se pueden cancelar facturas emitidas.
 
 | Paso | Acción | Resultado Esperado |
 |------|--------|----------------------|
@@ -98,15 +99,15 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 4 | Validar estado | Estado: Cancelada |
 | 5 | Intentar editar | No permite |
 
-**Criterio:** Cancelación correcta.
+**Criterio:** Las facturas se cancelan correctamente y no se pueden modificar después.
 
 ---
 
-### 2.3 Ver Factura
+**2.3 Ver Factura**
 
-### **CP-005: Consultar Todas las Facturas**
+**CP-005: Consultar Todas las Facturas**
 
-**Objetivo:** Validar listado completo.
+**Objetivo:**  Validar que se pueden visualizar todas las facturas generadas.
 
 | Paso | Acción | Resultado Esperado |
 |------|--------|----------------------|
@@ -115,11 +116,12 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 3 | Revisar campos | Correctos |
 | 4 | Abrir factura | Detalles visibles |
 
+**Criterio:** Todas las facturas se visualizan correctamente en el listado.
 ---
 
-### **CP-006: Buscar Factura por Número**
+**CP-006: Buscar Factura por Número**
 
-**Objetivo:** Validar búsqueda.
+**Objetivo:** Verificar la funcionalidad de búsqueda por número de factura.
 
 | Paso | Acción | Resultado Esperado |
 |------|--------|----------------------|
@@ -128,11 +130,13 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 3 | Buscar | Factura aparece |
 | 4 | Buscar inexistente | Mensaje: no encontrado |
 
+**Criterio:** La búsqueda encuentra facturas existentes y notifica cuando no existen.
+
 ---
 
-### **CP-007: Descargar/Ver PDF**
+**CP-007: Descargar/Ver PDF**
 
-**Objetivo:** Validar PDF.
+**Objetivo:** Validar que se puede acceder al PDF de la factura.
 
 | Paso | Acción | Resultado Esperado |
 |------|--------|----------------------|
@@ -141,11 +145,15 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 3 | Abrir PDF | Legible |
 | 4 | Ver contenido | Correcto |
 
+**Criterio:** El PDF se genera y contiene toda la información de la factura.
+
 ---
 
-### 2.4 Códigos
+**2.4 Códigos**
 
-### **CP-008: Generar Código de Barras (BR)**
+**CP-008: Generar Código de Barras (BR)**
+
+**Objetivo**: Verificar la generación de códigos de barras.
 
 | Paso | Acción | Resultado |
 |------|--------|-----------|
@@ -155,9 +163,13 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 4 | Generar | Código visible |
 | 5 | Descargar | Funciona |
 
+**Criterio:** Los códigos de barras se generan correctamente.
+
 ---
 
-### **CP-009: Generar Código QR**
+**CP-009: Generar Código QR**
+
+**Objetivo**: Validar la generación de códigos QR.
 
 | Paso | Acción | Resultado |
 |------|--------|-----------|
@@ -168,11 +180,15 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 5 | Escanear | Funciona |
 | 6 | Descargar | Funciona |
 
+**Criterio:** Los códigos QR se generan y son escaneables.
+
 ---
 
-### 2.5 Registro
+**2.5 Registro**
 
-### **CP-010: Registrar Nuevo Usuario**
+**CP-010: Registrar Nuevo Usuario**
+
+**Objetivo**: Verificar el registro de usuarios en el sistema.
 
 | Paso | Acción | Resultado |
 |------|--------|-----------|
@@ -182,106 +198,349 @@ Verificar que todas las funcionalidades del sistema operen correctamente y que e
 | 4 | Guardar | Registro exitoso |
 | 5 | Ver listado | Usuario aparece |
 
----
-
-### **CP-011: Registrar Producto**
-
-### **CP-012: Agregar Imagen al Carrusel**
-
-(se mantienen igual como en el documento)
+**Criterio:** Los usuarios se registran correctamente con sus datos y roles.
 
 ---
 
-### 2.6 NOTIFICACIONES
+**CP-011: Registrar Nuevo Producto**
 
-### **CP-013: Visualizar Notificaciones**
+**Objetivo**: Validar el registro de productos en el sistema.
 
 | Paso | Acción | Resultado |
 |------|--------|-----------|
-| 1 | Ir a Notificaciones | Vista abierta |
-| 2 | Ver listado | Visible |
-| 3 | Abrir | Información completa |
+| 1 | Acceder a "Registro" | Menú visible |
+| 2 | Seleccionar "Producto" | Formulario de producto se abre |
+| 3 | Ingresar datos (código, nombre, precio, descripción | Sistema acepta datos |
+| 4 | Agregar código de barras (si aplica) | Código asociado al producto |
+| 5 | Guardar producto | Producto registrado en inventario |
+| 6 | Verificar en inventario | Producto aparece en listado |
+
+**Criterio:** Los productos se registran con toda su información.
 
 ---
 
-### 2.7 Inventario
+**CP-012: Agregar Imagen al Carrusel**
 
-Incluye casos CP-014 al CP-018  
-(Todo igual como en el documento original)
+**Objetivo**: Verificar que se pueden agregar imágenes para el carrusel de inicio.
 
----
+| Paso | Acción | Resultado |
+|------|--------|-----------|
+| 1 | Acceder a "Registro" | Menú visible |
+| 2 | Seleccionar "Agregar Imagen" | Interfaz de carga de imagen se abre |
+| 3 | Seleccionar archivo de imagen desde el equipo | Sistema acepta formatos de imagen (JPG, PNG) |
+| 4 | Cargar/Subir la imagen | Imagen se sube correctamente |
+| 5 | Verificar mensaje de confirmación | Sistema confirma carga exitosa |
+| 6 | Ir a página de inicio | Nueva imagen aparece en el carrusel |
 
-### 2.8 Perfil
-Incluye CP-019, CP-020, CP-021
-
----
-
-### 2.9 Contacto
-Incluye CP-022
-
----
-
-### 2.10 Cerrar Sesión
-Incluye CP-023
+**Criterio:** Las imágenes se cargan y se muestran en el carrusel de inicio.
 
 ---
 
-## 3. Pruebas de Integración  
-Incluye CP-024 y CP-025
+**2.6 Notificaciones**
+
+**CP-013: Visualizar Notificaciones**
+
+**Objetivo:** Validar que las notificaciones se muestran correctamente.
+
+| Paso | Acción                          | Resultado Esperado                  |
+|------|----------------------------------|--------------------------------------|
+| 1    | Acceder a "Notificaciones"       | Sección de notificaciones visible    |
+| 2    | Verificar que aparecen notificaciones | Listado de notificaciones se muestra |
+| 3    | Revisar contenido de notificación | Información clara y completa         |
+| 4    | Hacer clic en una notificación   | Se puede ver el detalle completo     |
+
+**Criterio de aceptación:** Las notificaciones se visualizan con información clara.
 
 ---
 
-## 4. Pruebas de Usabilidad  
-Incluye CP-026 y CP-027
+**2.7 Inventario**
+
+**CP-014: Visualizar Inventario de Productos**
+
+**Objetivo:** Verificar que se puede consultar el inventario completo.
+
+| Paso | Acción                    | Resultado Esperado                           |
+|------|----------------------------|-----------------------------------------------|
+| 1    | Acceder a "Inventario"     | Listado de productos visible                 |
+| 2    | Verificar información      | Código, nombre, precio, cantidad visibles     |
+| 3    | Revisar orden de productos | Productos organizados correctamente           |
+
+**Criterio de aceptación:** Todo el inventario se visualiza con información completa.
 
 ---
 
-## 5. Gestión de Defectos
+**CP-015: Modificar Producto en Inventario**
 
-### **5.1 Clasificación**
-- Crítico  
-- Alto  
-- Medio  
-- Bajo  
+**Objetivo:** Validar la edición de información de productos.
 
-### **5.2 Reporte de Defectos**
-Debe incluir:  
-- Caso de prueba  
-- Descripción  
-- Pasos  
-- Resultado esperado vs actual  
-- Evidencia  
+| Paso | Acción                          | Resultado Esperado                     |
+|------|----------------------------------|-----------------------------------------|
+| 1    | Acceder a "Inventario"           | Listado visible                         |
+| 2    | Seleccionar un producto          | Detalles del producto se muestran       |
+| 3    | Clic en "Modificar" o "Editar"   | Formulario de edición se abre           |
+| 4    | Cambiar información              | Cambios se aceptan                      |
+| 5    | Guardar cambios                  | Producto actualizado                    |
+| 6    | Verificar en inventario          | Cambios reflejados correctamente        |
+
+**Criterio de aceptación:** Los productos se pueden modificar y los cambios se guardan.
+
+---
+
+**CP-016: Agregar Nuevo Producto desde Inventario**
+
+**Objetivo:** Verificar que se pueden agregar productos directamente desde el inventario.
+
+| Paso | Acción                                  | Resultado Esperado                |
+|------|------------------------------------------|------------------------------------|
+| 1    | Acceder a "Inventario"                   | Interfaz visible                   |
+| 2    | Clic en "Agregar Producto"               | Formulario se abre                 |
+| 3    | Ingresar información del producto        | Datos aceptados                    |
+| 4    | Guardar producto                         | Producto añadido al inventario     |
+| 5    | Verificar en listado                     | Nuevo producto aparece             |
+
+**Criterio de aceptación:** Se pueden agregar productos desde la sección de inventario.
+
+---
+
+**CP-017: Actualizar Lista de Inventario**
+
+**Objetivo:** Validar la función de actualización de inventario.
+
+| Paso | Acción                    | Resultado Esperado                     |
+|------|----------------------------|-----------------------------------------|
+| 1    | Acceder a "Inventario"     | Listado visible                         |
+| 2    | Clic en "Actualizar Lista" | Sistema recarga el inventario           |
+| 3    | Verificar cambios recientes| Nuevos datos se reflejan                |
+
+**Criterio de aceptación:** La lista se actualiza mostrando información reciente.
+
+---
+
+**CP-018: Eliminar Producto del Inventario**
+
+**Objetivo:** Verificar que se pueden eliminar productos.
+
+| Paso | Acción                     | Resultado Esperado                 |
+|------|-----------------------------|-------------------------------------|
+| 1    | Acceder a "Inventario"      | Listado visible                     |
+| 2    | Seleccionar un producto     | Producto seleccionado               |
+| 3    | Clic en "Eliminar"          | Solicita confirmación               |
+| 4    | Confirmar eliminación       | Producto eliminado                  |
+| 5    | Verificar listado           | Producto ya no aparece              |
+
+**Criterio de aceptación:** Los productos se eliminan correctamente del sistema.
+
+---
+
+**2.8 Perfil**
+
+**CP-019: Ver Perfil Propio**
+
+**Objetivo:** Validar que los usuarios pueden ver su propia información.
+
+| Paso | Acción                   | Resultado Esperado                    |
+|------|---------------------------|----------------------------------------|
+| 1    | Acceder a "Perfil"        | Información del usuario visible        |
+| 2    | Verificar datos           | Nombre, email, rol visibles            |
+| 3    | Revisar opciones          | Puede editar su información            |
+
+**Criterio de aceptación:** Los usuarios pueden ver su perfil completo.
+
+---
+
+**CP-020: Gestión de Usuarios como Superadmin**
+
+**Objetivo:** Verificar que el superadmin puede ver y modificar todos los usuarios.
+
+| Paso | Acción                           | Resultado Esperado                      |
+|------|-----------------------------------|------------------------------------------|
+| 1    | Iniciar sesión como superadmin    | Acceso concedido                         |
+| 2    | Acceder a "Perfil"                | Listado de todos los usuarios visible    |
+| 3    | Seleccionar un usuario            | Información del usuario se muestra       |
+| 4    | Modificar información             | Cambios se aceptan                       |
+| 5    | Guardar cambios                   | Usuario actualizado                      |
+| 6    | Verificar cambios                 | Información modificada correctamente     |
+
+**Criterio de aceptación:** El superadmin puede ver y modificar información de todos los usuarios.
+
+---
+
+**CP-021: Restricción de Acceso para Usuarios No Admin**
+
+**Objetivo:** Validar que usuarios regulares solo ven su propio perfil.
+
+| Paso | Acción                         | Resultado Esperado                       |
+|------|---------------------------------|-------------------------------------------|
+| 1    | Iniciar sesión usuario estándar | Acceso concedido                          |
+| 2    | Acceder a "Perfil"              | Solo su perfil es visible                 |
+| 3    | Intentar acceder a otros perfiles | No hay opción para ver otros usuarios   |
+
+**Criterio de aceptación:** Usuarios no admin no tienen acceso a perfiles ajenos.
+
+---
+
+**2.9 Contacto**
+
+**CP-022: Visualizar Información de Contacto**
+
+**Objetivo:** Verificar que la información de contacto se despliega correctamente.
+
+| Paso | Acción                    | Resultado Esperado                  |
+|------|----------------------------|--------------------------------------|
+| 1    | Clic en "Contacto"         | Texto de contacto se despliega       |
+| 2    | Verificar email            | Email visible y correcto            |
+| 3    | Verificar teléfono         | Número visible                      |
+| 4    | Verificar dirección        | Dirección completa visible           |
+| 5    | Clic nuevamente en contacto | El texto se oculta (toggle)         |
+
+**Criterio de aceptación:** La información se muestra completa y con opción de ocultar/mostrar.
+
+---
+
+**2.10 Cerrar Sesión**
+
+**CP-023: Cerrar Sesión Correctamente**
+
+**Objetivo:** Validar el proceso de cierre de sesión.
+
+| Paso | Acción                       | Resultado Esperado                                |
+|------|-------------------------------|----------------------------------------------------|
+| 1    | Clic en "Salir"               | Solicita confirmación                             |
+| 2    | Confirmar                     | Sesión se cierra                                   |
+| 3    | Verificar redirección         | Redirige al login                                  |
+| 4    | Intentar acceder a secciones  | Acceso bloqueado sin autenticación                 |
+| 5    | Botón "atrás" navegador       | No permite volver a páginas autenticadas           |
+
+**Criterio de aceptación:** No se puede acceder sin autenticación después de cerrar sesión.
+
+---
+
+### 3. Pruebas de Integración
+
+**CP-024: Crear Producto y Facturar**
+
+**Objetivo:** Verificar que los productos registrados se pueden usar en facturas.
+
+| Paso | Acción                                  | Resultado Esperado                  |
+|------|------------------------------------------|--------------------------------------|
+| 1    | Registrar nuevo producto                 | Producto creado                      |
+| 2    | Verificar en inventario                  | Producto aparece                     |
+| 3    | Ir a Facturación                         | Interfaz visible                     |
+| 4    | Agregar producto a factura               | Producto añadido                     |
+| 5    | Generar factura                          | Factura creada                       |
+
+**Criterio de aceptación:** El flujo completo funciona sin errores.
+
+---
+
+**CP-025: Modificar Inventario y Verificar en Facturación**
+
+**Objetivo:** Validar que los cambios se reflejan al facturar.
+
+| Paso | Acción                               | Resultado Esperado                      |
+|------|---------------------------------------|------------------------------------------|
+| 1    | Modificar precio en inventario        | Precio actualizado                       |
+| 2    | Ir a Facturación                      | Interfaz visible                         |
+| 3    | Agregar producto modificado           | Nuevo precio se refleja                  |
+| 4    | Verificar cálculos                    | Totales correctos                        |
+
+**Criterio de aceptación:** Los cambios se reflejan inmediatamente.
+
+---
+
+### 4. Pruebas de Usabilidad
+
+**CP-026: Navegación Intuitiva**
+
+**Objetivo:** Verificar facilidad de uso del sistema.
+
+| Paso | Acción                        | Resultado Esperado                        |
+|------|--------------------------------|--------------------------------------------|
+| 1    | Usuario nuevo ingresa          | Identifica secciones principales           |
+| 2    | Crear factura sin ayuda        | Proceso claro                             |
+| 3    | Buscar factura                 | Búsqueda fácil de localizar                |
+| 4    | Navegar entre secciones        | Menús claros y accesibles                  |
+
+**Criterio de aceptación:** Cualquier usuario puede operar sin instrucciones.
+
+---
+
+**CP-027: Diseño Responsive (Móvil)**
+
+**Objetivo:** Validar funcionamiento en móviles.
+
+| Paso | Acción                  | Resultado Esperado                        |
+|------|--------------------------|--------------------------------------------|
+| 1    | Acceder desde smartphone | Interfaz adaptada                          |
+| 2    | Navegar                 | Botones accesibles                         |
+| 3    | Crear factura           | Proceso funcional                          |
+| 4    | Ver facturas en tablet  | Lectura correcta                           |
+
+**Criterio de aceptación:** Funciona correctamente en diferentes dispositivos.
+
+---
+
+### 5. Gestión de Defectos
+
+**5.1 Clasificación de Defectos**
+
+**Crítico:** Impide usar una funcionalidad principal (ej: no se pueden crear facturas)  
+**Tiempo de resolución:** Inmediato
+
+**Alto:** Afecta funcionalidad importante pero hay alternativa (ej: búsqueda no funciona pero se puede navegar manualmente)  
+**Tiempo de resolución:** 1-2 días
+
+**Medio:** Afecta funcionalidad secundaria (ej: error en formato de fecha)  
+**Tiempo de resolución:** 3-5 días
+
+**Bajo:** Problemas cosméticos o mejoras (ej: alineación de texto)  
+**Tiempo de resolución:** Próximo sprint
+
+---
+
+**5.2 Reporte de Defectos**
+
+Cada defecto debe incluir:
+
+- Número de caso de prueba  
+- Descripción del problema  
+- Pasos para reproducir  
+- Resultado esperado vs resultado actual  
+- Capturas de pantalla (si aplica)  
 - Severidad  
-- Dispositivo/Navegador  
+- Navegador/dispositivo usado  
 
 ---
 
-##  6. Criterios de Aceptación General
-Para dar el sistema como aprobado:  
-- No hay defectos críticos  
-- Funcionalidades principales operativas  
-- Navegación intuitiva  
-- Datos correctos  
-- Pruebas pasadas correctamente  
+## 6. Criterios de Aceptación General
+Para considerar el sistema listo para producción:
+
+- Todas las funcionalidades principales operan correctamente  
+- No hay defectos críticos sin resolver  
+- Los defectos de severidad alta están resueltos o tienen workaround  
+- El sistema es usable en navegadores principales (Chrome, Firefox, Edge)  
+- La navegación es intuitiva y clara  
+- Los datos se guardan y recuperan correctamente  
+- No hay pérdida de información al realizar operaciones  
 
 ---
 
 ## 7. Recursos Necesarios
 
-### **7.1 Equipo**
+**7.1 Equipo**
 - 1 Líder de pruebas  
-- 2 Testers  
+- 2 Testers funcionales  
 
-### **7.2 Herramientas**
-- Chrome, Firefox, Edge  
-- PC, laptop, smartphone, tablet  
-- Excel u otra herramienta para defectos  
+**7.2 Herramientas**
+- Navegadores: Chrome, Firefox, Edge  
+- Dispositivos: PC, laptop, smartphone, tablet  
+- Herramienta de gestión de defectos: Excel o similar  
 
-### **7.3 Datos de Prueba**
-- Usuarios de prueba  
+**7.3 Datos de Prueba**
+- Usuarios de prueba (admin, superadmin, usuario estándar)  
 - Productos de ejemplo  
-- Clientes  
-- Imágenes  
+- Clientes de prueba  
+- Imágenes para carrusel  
 
 ---
 
