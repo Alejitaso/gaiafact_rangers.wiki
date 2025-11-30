@@ -85,10 +85,10 @@
 # HU008 generar códigos de barras
 || | |
 |--------|------|---------|
-|**Número:**| **Usuario:** ||
-| **Nombre de historia:** | |
+|**Número:**| **Usuario:** |Super administrador , Administrador , Usuario |
+| **Nombre de historia:** | generar códigos de barras|
 | **Prioridad en negocio:**|alta| **Riesgo en desarrollo:** medio|
 | **Puntos estimados:** | 5| **Iteración asignada:** Fase 2 | 
 | **Programador responsable:** |Alejandro Alzate|
-| **Descripción:** | |
-| **Validación:** ||
+| **Descripción:** | El usuario autorizado podrá generar el código de barras de un producto o varios registrados <br>  en el sistema, con el fin de descargarlo o imprimirlo para su uso en la tienda. |
+| **Validación:** |El sistema genera el código de barras correspondiente al producto <br>  seleccionado y permite descargarlo o imprimirlo correctamente. |
