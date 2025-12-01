@@ -1,6 +1,6 @@
 # 1. Documento de Registro de Cambios a Productos o Procesos
 
-**Nombre del Proyecto:** Sistema de Facturación Electrónica  
+**Nombre del Proyecto:** Sistema de Facturación Electrónica Gaiafact
 **Fecha de Elaboración:** 8 de julio de 2025  
 **Elaborado por:** Miguel Ángel Cardona, Alejandro Alzate, Valentina Tapasco, Lisseth Soto, Yeraldine Monroy  
 **Versión del documento:** 1.0
