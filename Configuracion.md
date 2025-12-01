@@ -67,6 +67,9 @@ npm install
 
 cd frontend
 npm install
+
+### Para correr Front y Back:
+npm run start
 ```
 
 ---
