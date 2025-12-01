@@ -1,4 +1,4 @@
-# Documento de Registro de Cambios a Productos o Procesos
+# 1. Documento de Registro de Cambios a Productos o Procesos
 
 **Nombre del Proyecto:** Sistema de Facturación Electrónica  
 **Fecha de Elaboración:** 8 de julio de 2025  
@@ -7,7 +7,7 @@
 
 ---
 
-# Registro de Cambios Realizados
+# 2. Registro de Cambios Realizados
 
 | Fecha del Cambio | Responsable | Cambio Realizado | Tipo de Cambio | Justificación | Afecta a otros módulos |
 |------------------|-------------|------------------|----------------|---------------|-------------------------|
@@ -56,31 +56,31 @@
 | 2025-10-25 | Equipo de desarrollo | Se corrigieron errores en el registro de usuario | Producto | Mejorar la validación de datos y evitar duplicidad en los registros | Sí |
 | 2025-10-26 | Equipo de desarrollo | Se añadieron notificaciones visuales en el sistema | Producto | Informar al usuario sobre eventos y acciones importantes dentro del sistema | Sí |
 | 2025-10-26 | Equipo de desarrollo | Se agregó la opción de subir imágenes al carrusel principal | Producto | Actualizar el contenido visual del sistema y mejorar su personalización | No |
-| 2025-10-27 | Equipo de desarrollo | Se configuraron vistas específicas según el tipo de usuario | Producto | Controlar los permisos y mejorar la seguridad del sistema | Sí |
+| 2025-10-27 | Equipo de desarrollo | Se configuraron vistas específicas según el tipo de usuario (Admin, Superadmin, Usuario) | Producto | Controlar los permisos y mejorar la seguridad del sistema | Sí |
 | 2025-10-28 | Equipo de desarrollo | Se integró la generación de códigos QR y BR en el módulo de facturación | Producto | Permitir la validación y trazabilidad de facturas electrónicas conforme al estándar DIAN | Sí |
 | 2025-10-29 | Equipo de desarrollo | Elaboración del plan de pruebas, documento final y manual técnico | Proceso | Completar la documentación requerida para la entrega final del proyecto | No |
 | 2025-10-29 | Equipo de desarrollo | Creación del manual de administrador y superadministrador, además de la matriz de revisión | Proceso | Facilitar el uso y validación del sistema en entornos administrativos | No |
-| 2025-10-30 | Equipo de desarrollo | Se añadieron filtros en la vista Ver Factura | Producto | Facilitar la búsqueda, filtrado y organización de las facturas | Sí |
-| 2025-10-10 | Equipo de desarrollo | Visualización de datos en Ver Factura (número, cliente, total, fecha, PDF) | Producto | Mejorar la navegación y acceso rápido al documento PDF | Sí |
-| 2025-10-18 | Equipo de desarrollo | Restricción del registro de usuarios solo para Administradores y Superadministradores | Proceso | Garantizar correcta asignación de roles y seguridad | Sí |
-| 2025-09-10 | Equipo de desarrollo | Subir imágenes al carrusel desde registro | Producto | Facilitar administración del carrusel | Sí |
-| 2025-11-08 | Equipo de desarrollo | Rediseño completo de interfaz de notificaciones | Producto | Modernizar UX y mejorar legibilidad de alertas | Sí |
-| 2025-09-15 | Equipo de desarrollo | Total de productos, stock bajo y buscador en inventario | Producto | Mejor gestión y acceso rápido a información clave | Sí |
-| 2025-09-17 | Equipo de desarrollo | Creación del módulo de Gestión de Usuarios | Producto | Control de accesos y perfiles del sistema | Sí |
-| 2025-09-17 | Equipo de desarrollo | Vista Listado de Usuarios + Crear / Recargar | Producto | Seguridad y control de acceso a perfiles | Sí |
-| 2025-11-02 | Equipo de desarrollo | Módulo de atajos de teclado | Producto | Navegación rápida y mejora de eficiencia | Sí |
-| 2025-09-10 | Equipo de desarrollo | Pantalla de carga visual personalizada | Producto | Mejorar UX durante tiempos de espera | Sí |
-| 2025-10-15 | Equipo de desarrollo | Eliminación de autorregistro | Producto | Fortalecer seguridad y control de acceso | Sí |
-| 2025-11-20 | Equipo de desarrollo | Despliegue del back-end en Railway para corregir fallos | Producto | Corregir errores críticos | Sí |
-| 2025-11-- | Equipo de desarrollo | Se añadió el método de pago dentro de la pantalla de facturación | Producto | Mejorar flujo de facturación y cumplir sugerencias del jurado | Sí |
-| 2025-11-- | Equipo de desarrollo | Se añadió la sección de método de pago en la factura descargada | Producto | Información completa y coherente en la factura | Sí |
-| 2025-11-- | Equipo de desarrollo | Registro de logs visibles solo para Superadmin | Producto | Mejor trazabilidad y auditoría interna | Sí |
-| 2025-11-- | Equipo de desarrollo | Buscador en el listado de usuarios | Producto | Búsqueda rápida y eficiente de usuarios | No |
-| 2025-11-- | Equipo de desarrollo | Activar/Inactivar usuarios desde perfil (Admin/Superadmin) | Producto | Mayor control del acceso al sistema | Sí |
+| 2025-10-30 | Equipo de desarrollo | Se añadieron filtros en la vista Ver Factura (tipo de factura, selección de fecha, ordenamiento por fecha y orden asc/desc) | Producto | Facilitar la búsqueda, filtrado y organización de las facturas, mejorando la usabilidad del módulo | Sí |
+| 2025-10-10 | Equipo de desarrollo | Se agregó la visualización de la información en la tabla de Ver Factura: número de factura, cliente, total, fecha y acción de descarga en PDF | Producto | Permitir al usuario visualizar de manera clara y detallada la información de cada factura, mejorando la navegación y el acceso rápido al documento PDF. | Sí |
+| 2025-10-18 | Equipo de desarrollo | Se restringió el registro de usuarios para que solo pueda ser realizado por Administradores y Superadministradores | Proceso | Garantizar la correcta asignación de roles y mantener la coherencia lógica y de seguridad dentro del sistema | Sí |
+| 2025-09-10 | Equipo de desarrollo | Se agregó la funcionalidad para subir imágenes en la sección de registro, permitiendo cargar imágenes al carrusel del inicio | Producto | Facilitar la administración del carrusel permitiendo agregar o reemplazar imágenes de manera sencilla | Sí |
+| 2025-11-08 | Equipo de desarrollo | Rediseño completo de la interfaz de notificaciones (Alertas, Toasts y mensajes del sistema) | Producto | Modernizar la experiencia de usuario (UX) del sistema y reemplazar el diseño anterior que se consideraba obsoleto, mejorando la legibilidad y el impacto visual de los avisos | Sí |
+| 2025-09-15 | Equipo de desarrollo | Se agregaron las siguientes funcionalidades clave en la sección de Inventario: la visualización del Total de Productos, el indicador de Stock Bajo y una barra de búsqueda en la parte superior derecha de la tabla | Producto | Mejorar la gestión y control del inventario, permitiendo a los usuarios obtener información de resumen de forma rápida (Total/Stock Bajo) y facilitando la localización de ítems mediante la barra de búsqueda | Sí |
+| 2025-09-17 | Equipo de desarrollo | Creación del módulo de Gestión de Usuarios, incluyendo visualización de Rol/Estado, botón de acceso directo y listado de perfiles de usuario | Producto | Implementar la funcionalidad de administración de usuarios para permitir la gestión, monitoreo y control de accesos y perfiles del sistema. | Sí |
+| 2025-09-17 | Equipo de desarrollo | Creación de la vista "Listado de Usuarios del Sistema", incluyendo opciones para Crear y Recargar, con la restricción de que solo los roles Superadmin y Administrador pueden acceder y ver los perfiles | Producto | Garantizar la seguridad y el control de acceso a la información sensible de los usuarios del sistema, limitando la gestión de perfiles únicamente a roles con privilegios | Sí |
+| 2025-11-02 | Equipo de desarrollo | Se implementó el módulo de "Atajos de Teclado", añadiendo combinaciones (ej. Ctrl + I, Ctrl + B) para facilitar la navegación rápida a módulos clave (Inicio, Facturas, Notificaciones, Contacto, Facturación) | Producto | Optimizar la velocidad de interacción del usuario con el sistema, permitiendo la ejecución de acciones comunes sin usar el mouse, lo cual mejora la eficiencia y la accesibilidad | Sí |
+| 2025-09-10 | Equipo de desarrollo | Se implementó una pantalla de carga (Loading Screen) visualmente atractiva con un elemento gráfico personalizado, que se muestra mientras se espera la carga de contenido o datos pesados | Producto | Mejorar la experiencia del usuario (UX) al proporcionar una retroalimentación visual durante los tiempos de espera del sistema y evitar la percepción de lentitud o congelamiento | Sí |
+| 2025-10-15 | Equipo de desarrollo | Se eliminó la funcionalidad de autorregistro de usuarios. El registro de nuevos usuarios queda estrictamente limitado a los roles con privilegios (Administrador y Superadmin) | Producto | Fortalecer la seguridad del sistema y mejorar el control de acceso, asegurando que solo el personal autorizado (Administradores) pueda crear y validar las cuentas de los nuevos usuarios | Sí |
+| 2025-11-20 | Equipo de desarrollo | Se desplegó el back-end del aplicativo hacia railway para corregir fallos | Producto | Se hizo con el fin de corregir errores | Sí |
+| 2025-11-- | Equipo de desarrollo | Se añadió el método de pago dentro de la pantalla de facturación | Producto | Mejorar el flujo de facturación y ajustarse a las sugerencias recibidas tras la primera presentación del proyecto final | Sí |
+| 2025-11-- | Equipo de desarrollo | Se añadió la sección de método de pago en la factura descargada | Producto | Permitir que la información de la factura sea completa, coherente y útil para el usuario | Sí |
+| 2025-11-- | Equipo de desarrollo | Se implementó el registro de logs para capturar acciones realizadas por los usuarios, visibles únicamente para el Superadmin | Producto | Mejorar la trazabilidad, auditoría y control de actividades dentro del sistema | Sí |
+| 2025-11-- | Equipo de desarrollo | Se añadió un buscador dentro del listado de usuarios para permitir filtrar y localizar usuarios específicos | Producto | Facilitar la administración y gestión de usuarios, permitiendo búsquedas rápidas | No |
+| 2025-11-- | Equipo de desarrollo | Se agregó la opción para que Administradores y Superadmin puedan cambiar el estado de un usuario (activo ↔ inactivo) desde el perfil seleccionado. | Producto | Proveer mayor control sobre el acceso al sistema y gestionar permisos de forma eficiente. | Sí |
 
 ---
 
-# Observaciones Generales
+# 3. Observaciones Generales
 
 Todos los cambios fueron orientados a mejorar la experiencia del usuario (UX), tanto a nivel visual como funcional.  
 Se tuvo en cuenta la accesibilidad, el orden de los elementos y la coherencia en la navegación entre módulos.  
