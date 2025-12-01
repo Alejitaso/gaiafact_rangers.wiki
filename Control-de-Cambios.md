@@ -77,6 +77,8 @@
 | 24-11-2025 | Equipo de desarrollo | Se implementó el registro de logs para capturar acciones realizadas por los usuarios, visibles únicamente para el Superadmin | Producto | Mejorar la trazabilidad, auditoría y control de actividades dentro del sistema | Sí |
 | 25-11-2025 | Equipo de desarrollo | Se añadió un buscador dentro del listado de usuarios para permitir filtrar y localizar usuarios específicos | Producto | Facilitar la administración y gestión de usuarios, permitiendo búsquedas rápidas | No |
 | 25-11-2025 | Equipo de desarrollo | Se agregó la opción para que Administradores y Superadmin puedan cambiar el estado de un usuario (activo ↔ inactivo) desde el perfil seleccionado | Producto | Proveer mayor control sobre el acceso al sistema y gestionar permisos de forma eficiente | Sí |
+| 25-11-2025 | Equipo de desarrollo | Se añadieron logs específicos para informar al Superadmin y Administrador sobre las notificaciones enviadas, visibles en el módulo de Notificaciones | Producto | Mejorar la trazabilidad y control sobre las notificaciones generadas dentro del sistema | Sí |
+
 
 ---
 
