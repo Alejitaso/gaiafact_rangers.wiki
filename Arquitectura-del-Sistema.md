@@ -1,7 +1,7 @@
 # Diagramas Generales
 
 Esta sección contiene todos los diagramas realizados para el proyecto, organizados por tipo.
-
+.
 ---
 
 ## 1. Diagrama de Clases
