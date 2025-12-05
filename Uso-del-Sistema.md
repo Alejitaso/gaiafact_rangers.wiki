@@ -1,7 +1,7 @@
 ---
 
 ## 1. Manual técnico 
-Documento con la descripción de la arquitectura, componentes principales y detalles del funcionamiento <br> interno del sistema. <br>
+Documento con la descripción de la arquitectura, componentes principales y detalles del funcionamiento <br> interno del sistema.<br>
 [Manual técnico.docx.pdf](https://github.com/user-attachments/files/23967814/Manual.tecnico.docx.pdf)
 
 ---
