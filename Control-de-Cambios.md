@@ -4,7 +4,7 @@
 **Fecha de Elaboración:** 8 de julio de 2025  
 **Elaborado por:** Miguel Ángel Cardona, Alejandro Alzate, Valentina Tapasco, Lisseth Soto, Yeraldine Monroy  
 **Versión del documento:** 1.0
-ñ.
+
 ---
 
 # 2. Registro de Cambios Realizados
