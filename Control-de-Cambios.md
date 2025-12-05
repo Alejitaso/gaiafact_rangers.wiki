@@ -78,7 +78,12 @@
 | 25-11-2025 | Equipo de desarrollo | Se añadió un buscador dentro del listado de usuarios para permitir filtrar y localizar usuarios específicos | Producto | Facilitar la administración y gestión de usuarios, permitiendo búsquedas rápidas | No |
 | 25-11-2025 | Equipo de desarrollo | Se agregó la opción para que Administradores y Superadmin puedan cambiar el estado de un usuario (activo ↔ inactivo) desde el perfil seleccionado | Producto | Proveer mayor control sobre el acceso al sistema y gestionar permisos de forma eficiente | Sí |
 | 25-11-2025 | Equipo de desarrollo | Se añadieron logs específicos para informar al Superadmin y Administrador sobre las notificaciones enviadas, visibles en el módulo de Notificaciones | Producto | Mejorar la trazabilidad y control sobre las notificaciones generadas dentro del sistema | Sí |
-| 2025-11-- | Equipo de desarrollo | Se cambiaron los colores del indicador de stock y del número de productos en el inventario para mejorar su visibilidad | Producto | Aumentar la claridad visual y facilitar la identificación del estado del inventario | No |
+| 25-11-2025 | Equipo de desarrollo | Se cambiaron los colores del indicador de stock y del número de productos en el inventario para mejorar su visibilidad | Producto | Aumentar la claridad visual y facilitar la identificación del estado del inventario | No |
+| 27-11-2025 | Equipo de desarrollo | Se añadieron tres filtros de daltonismo según el tipo de condición visual del usuario | Producto | Mejorar la accesibilidad del sistema para usuarios con dificultades visuales | No |
+| 28-11-2025 | Equipo de desarrollo | Se añadió la fecha de creación del perfil del usuario | Producto | Permitir un mejor control y trazabilidad de los usuarios registrados | No |
+| 28-11-2025 | Equipo de desarrollo | Se agregó la visualización de la fecha de registro y el número de documento en la sección Ver Perfil | Producto | Brindar información más completa y detallada del usuario | No |
+| 01-12-2025 | Equipo de desarrollo | Se realizó el cambio del servicio de envío de correos de Nodemailer a SendGrid | Producto | Mejorar la confiabilidad y entrega de correos del sistema | Sí |
+| 01-12-2025 | Equipo de desarrollo | Se añadió una barra de búsqueda de usuarios disponible para Superadmin y Administrador | Producto | Facilitar la gestión y localización rápida de usuarios dentro del sistema | No |
 
 
 ---
