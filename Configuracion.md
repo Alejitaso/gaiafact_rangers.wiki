@@ -1,7 +1,7 @@
 # Configuración del Proyecto
 
 En esta sección se encuentra todo lo necesario para preparar su entorno de trabajo y ejecutar GaiaFact correctamente.
-
+.
 ---
 
 ## 1. Requisitos Previos del Sistema
