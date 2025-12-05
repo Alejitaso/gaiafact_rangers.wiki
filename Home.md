@@ -1,7 +1,7 @@
 # Documentación Principal: Sistema de Gestión GaiaFact
 
 ¡Bienvenidos a la Wiki de **GaiaFact**! Aquí se encuentra la documentación técnica y funcional del sistema de facturación electrónica.
-.
+
 ---
 
 ## 1. Estado Actual del Proyecto
