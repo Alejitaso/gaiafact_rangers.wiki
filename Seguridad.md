@@ -1,7 +1,7 @@
 # Seguridad del Sistema — GaiaFact
 
 Esta sección documenta las prácticas, modelos y mecanismos de seguridad implementados en GaiaFact para garantizar la protección de la información, la integridad de los datos y la operación segura del sistema.
-
+.
 ---
 
 ## 1. Modelo de Amenazas
