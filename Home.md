@@ -89,7 +89,7 @@ El sistema GaiaFact fue desarrollado como una solución completa para la gestió
   La plataforma está optimizada para ajustarse correctamente a las pantallas de teléfonos y garantizar una experiencia fluida.
 
 ---
-## Mockaps 
+## 6. Mockups 
 ---
 En esta sección se presentan los mockups de la interfaz, utilizados como guía  visual para el diseño y<br>desarrollo del sistema.
 <br>
