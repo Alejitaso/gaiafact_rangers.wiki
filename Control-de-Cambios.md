@@ -84,6 +84,8 @@
 | 28-11-2025 | Equipo de desarrollo | Se agregó la visualización de la fecha de registro y el número de documento en la sección Ver Perfil | Producto | Brindar información más completa y detallada del usuario | No |
 | 01-12-2025 | Equipo de desarrollo | Se realizó el cambio del servicio de envío de correos de Nodemailer a SendGrid | Producto | Mejorar la confiabilidad y entrega de correos del sistema | Sí |
 | 01-12-2025 | Equipo de desarrollo | Se añadió una barra de búsqueda de usuarios disponible para Superadmin y Administrador | Producto | Facilitar la gestión y localización rápida de usuarios dentro del sistema | No |
+| 01-12-2025 | Equipo de desarrollo | Se habilitó la visualización del inventario para el usuario facturador | Producto | Facilitar el acceso a la información de stock para mejorar el proceso de facturación | Sí |
+
 
 
 ---
