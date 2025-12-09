@@ -10,7 +10,7 @@
 | :--- | :--- | :--- |
 | **V1.0** | 🟢 Finalizada | Primera versión beta presentada. |
 | **V2.0** | 🟢 Finalizada | Versión presentada como proyecto final del SENA. |
-| **V3.0** | 🟡 En Desarrollo | Implementación actual con mejoras y correcciones. |
+| **V3.0** | 🟢 Finalizada | Implementación actual con mejoras y correcciones. |
 
 > **NOTA:** La versión activa de desarrollo corresponde a la V3.0. Las versiones anteriores sirven como referencia histórica del avance del proyecto.
 
