@@ -89,3 +89,17 @@ El sistema GaiaFact fue desarrollado como una solución completa para la gestió
   La plataforma está optimizada para ajustarse correctamente a las pantallas de teléfonos y garantizar una experiencia fluida.
 
 ---
+## Mockaps 
+---
+En esta sección se presentan los mockups de la interfaz, utilizados como guía  visual para el diseño y<br>desarrollo del sistema.
+<br>
+[mockups .pdf](https://github.com/user-attachments/files/24045433/mockups.pdf)
+<br>
+[MOCKAPS DE GAIAFACT.pdf](https://github.com/user-attachments/files/24045435/MOCKAPS.DE.GAIAFACT.pdf)
+<br>
+[Mocakps.pdf](https://github.com/user-attachments/files/24045436/Mocakps.pdf)
+<br>
+[mockups_a.pdf](https://github.com/user-attachments/files/24045438/mockups_a.pdf)
+<br>
+[mockups.pdf](https://github.com/user-attachments/files/24045439/mockups.pdf)
+
