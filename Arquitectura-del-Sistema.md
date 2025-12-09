@@ -3,8 +3,14 @@
 Esta sección contiene todos los diagramas realizados para el proyecto, organizados por tipo.
 
 ---
+## 1.Diagrama de base de datos <br>
+Diagrama del modelo de datos utilizado en el proyecto, detallando las tablas principales y sus conexiones. <br>
+---
 
-## 1. Diagrama de Clases
+![base de datos_actu_page-0001 (1)](https://github.com/user-attachments/assets/7a764d0b-6da9-43d5-869d-17c6a7d389cc)
+![base de datos_actu_page-0001 (2)](https://github.com/user-attachments/assets/8eb75e2f-efe5-41ef-9096-99ce619adf4d)
+---
+## 2. Diagrama de Clases
 Carpeta destinada exclusivamente para el diagrama de clases del proyecto.
 
 - **diagrama de clases**
@@ -20,7 +26,7 @@ Carpeta destinada exclusivamente para el diagrama de clases del proyecto.
 ---
 
 
-## 2. Diagramas de Actividades
+## 3. Diagramas de Actividades
 Incluye todos los diagramas de actividades del sistema.
 
 - **diagrama de actividad 1 Admin**
@@ -47,7 +53,7 @@ Incluye todos los diagramas de actividades del sistema.
 
 ---
 
-## 3. Diagramas de Secuencia
+## 4. Diagramas de Secuencia
 Contiene los diagramas de secuencia por cada flujo del sistema.
 
 - **Diagrama de secuencia 1 SuperAdmin**
@@ -82,7 +88,7 @@ Contiene los diagramas de secuencia por cada flujo del sistema.
 
 ---
 
-## 4. Diagrama de Componentes
+## 5. Diagrama de Componentes
 Incluye el diagrama general de componentes del sistema.
 
 - **diagrama de componentes**
@@ -100,7 +106,7 @@ Incluye el diagrama general de componentes del sistema.
 
 ---
 
-## 5. Tecnologías Utilizadas
+## 6. Tecnologías Utilizadas
 
 El desarrollo de GaiaFact se construyó usando una arquitectura moderna, modular y optimizada para manejar la facturación electrónica de forma ágil.
 
