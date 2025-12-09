@@ -4,7 +4,9 @@ Esta sección contiene todos los diagramas realizados para el proyecto, organiza
 
 ---
 ## 1.Diagrama de base de datos <br>
+
 Diagrama del modelo de datos utilizado en el proyecto, detallando las tablas principales y sus conexiones. <br>
+
 ![base de datos_actu_page-0001 (1)](https://github.com/user-attachments/assets/7a764d0b-6da9-43d5-869d-17c6a7d389cc)
 ![base de datos_actu_page-0001 (2)](https://github.com/user-attachments/assets/8eb75e2f-efe5-41ef-9096-99ce619adf4d)
 ---
