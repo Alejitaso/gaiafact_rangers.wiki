@@ -4,136 +4,193 @@ Esta sección documenta las prácticas, modelos y mecanismos de seguridad implem
 
 ---
 
-## 1. Modelo de Amenazas
+# 1.  Modelo de Amenazas
 
 El modelo de amenazas identifica los posibles riesgos y escenarios que pueden comprometer la seguridad del sistema GaiaFact.
 
-### **Principales amenazas detectadas**
+---
 
-#### **Amenaza 1: Acceso No Autorizado**
-- **Descripción:** Un usuario no autorizado intenta acceder al sistema o a información restringida.  
-- **Impacto:** Alto  
-- **Vectores:** Contraseñas débiles, robo de credenciales, sesiones sin expirar.
+## Principales amenazas detectadas
 
-#### **Amenaza 2: Manipulación de Datos**
-- **Descripción:** Alteración de facturas, productos o usuarios sin permisos.  
-- **Impacto:** Crítico  
-- **Vectores:** Usuarios internos maliciosos, fallos de validación, brechas de permisos.
-
-#### **Amenaza 3: Inyección o Manipulación de Peticiones**
-- **Descripción:** Intento de enviar datos maliciosos a través de formularios o de la API.  
-- **Impacto:** Alto  
-- **Vectores:** Inputs sin sanitizar, endpoints no protegidos.
-
-#### **Amenaza 4: Robo de Información**
-- **Descripción:** Acceso a información sensible como facturas, datos personales o registros.  
-- **Impacto:** Alto  
-- **Vectores:** Canales sin cifrado, tokens expuestos, mala práctica en manejo de datos.
-
-#### **Amenaza 5: Denegación de Servicio (DoS)**
-- **Descripción:** Sobrecarga del sistema para impedir su funcionamiento.  
-- **Impacto:** Medio  
-- **Vectores:** Peticiones repetidas o automatizadas, endpoints sin límites.
+### **Amenaza 1: Acceso no autorizado**
+| Elemento | Detalle |
+|---------|---------|
+| **Descripción** | Un usuario no autorizado intenta acceder al sistema o a información restringida. |
+| **Impacto** | Alto |
+| **Vectores** | Contraseñas débiles, robo de credenciales, sesiones sin expirar. |
 
 ---
 
-## 2. Modelos de Seguridad Implementados
-
-En GaiaFact se integraron diferentes mecanismos y medidas de seguridad para mitigar las amenazas detectadas.
-
-### **Autenticación y Autorización**
-- Inicio de sesión mediante credenciales únicas por usuario.  
-- Asignación de **roles**: Usuario, Administrador y Superadmin.  
-- Acceso restringido según el rol.  
-- Token JWT para validar la sesión del usuario.  
-
-### **Validación y Sanitización**
-- Validación de inputs en formularios y endpoints.  
-- Sanitización de campos sensibles (nombres, correos, descripciones).  
-- Prevención de inyección maliciosa en solicitudes.
-
-### **Protección de la API**
-- Tokens JWT firmados con clave privada.  
-- Expiración automática de sesiones.  
-- Middleware de validación en cada ruta.  
-- Restricción de acceso a endpoints según el rol.
-
-### **Seguridad de Datos**
-- Cifrado de contraseñas con bcrypt.  
-- No se almacenan contraseñas en texto plano.  
-- Manejo seguro de información de facturas y usuarios.  
-- Separación entre frontend y backend.
-
-### **Seguridad de Sesiones**
-- Expiración automática del token.  
-- Logout seguro (invalidación local del token).  
-- Prevención contra ataques de reuso de token.
-
-### **Seguridad en Comunicaciones**
-- Peticiones manejadas mediante HTTPS (en despliegue real).  
-- Separación de claves y variables mediante archivos `.env`.
+### **Amenaza 2: Manipulación de Datos**
+| Elemento | Detalle |
+|---------|---------|
+| **Descripción** | Alteración de facturas, productos o usuarios sin permisos. |
+| **Impacto** | Crítico |
+| **Vectores** | Usuarios internos maliciosos, fallos de validación, brechas de permisos. |
 
 ---
 
-## 3. Historias de Arquitectura de Seguridad
+### **Amenaza 3: Inyección o manipulación de peticiones**
+| Elemento | Detalle |
+|---------|---------|
+| **Descripción** | Intento de enviar datos maliciosos a través de formularios o de la API. |
+| **Impacto** | Alto |
+| **Vectores** | Inputs sin sanitizar, endpoints no protegidos. |
+
+---
+
+### **Amenaza 4: Robo de Información**
+| Elemento | Detalle |
+|---------|---------|
+| **Descripción** | Acceso a información sensible como facturas, datos personales o registros. |
+| **Impacto** | Alto |
+| **Vectores** | Canales sin cifrado, tokens expuestos, mala práctica en manejo de datos. |
+
+---
+
+### **Amenaza 5: Denegación de Servicio (DoS)**
+| Elemento | Detalle |
+|---------|---------|
+| **Descripción** | Sobrecarga del sistema para impedir su funcionamiento. |
+| **Impacto** | Medio |
+| **Vectores** | Peticiones repetidas o automatizadas, endpoints sin límites. |
+
+---
+
+# 2. Modelos de Seguridad Implementados
+
+En GaiaFact se integraron diferentes mecanismos y medidas para mitigar las amenazas detectadas.
+
+---
+
+## **Autenticación y Autorización**
+| Mecanismo | Descripción |
+|-----------|-------------|
+| Inicio de sesión | Credenciales únicas por usuario |
+| Roles | Usuario, Administrador, Superadmin |
+| Accesos | Restricciones según rol |
+| Token JWT | Valida la sesión del usuario |
+
+---
+
+## **Validación y Sanitización**
+| Mecanismo | Descripción |
+|-----------|-------------|
+| Validación | Inputs en formularios y endpoints |
+| Sanitización | Nombres, correos, descripciones |
+| Prevención | Evita inyección maliciosa |
+
+---
+
+## **Protección de la API**
+| Mecanismo | Descripción |
+|-----------|-------------|
+| Tokens JWT | Firmados con clave privada |
+| Sesiones | Expiran automáticamente |
+| Middleware | Valida cada ruta |
+| Acceso | Filtrado por rol |
+
+---
+
+## **Seguridad de Datos**
+| Mecanismo | Descripción |
+|-----------|-------------|
+| Cifrado | Contraseñas con bcrypt |
+| Sin texto plano | Nunca se guardan claves directamente |
+| Datos sensibles | Manejo seguro de usuarios y facturas |
+| Arquitectura | Separación frontend-backend |
+
+---
+
+## **Seguridad de Sesiones**
+| Mecanismo | Descripción |
+|-----------|-------------|
+| Expiración del token | Sesiones seguras |
+| Logout seguro | Invalidación local |
+| Prevención | Evita reuso del token |
+
+---
+
+## **Seguridad en Comunicaciones**
+| Mecanismo | Descripción |
+|-----------|-------------|
+| HTTPS | En despliegue real |
+| Variables | Manejo seguro con `.env` |
+
+---
+
+# 3. Historias de Arquitectura de Seguridad
 
 A continuación se presentan las historias que describen cómo la seguridad se integra en la arquitectura del software.
 
-### **Historia 1 — Protección de Accesos**
-**Como** superadmin,  
-**quiero** que el sistema valide los roles de usuario,  
-**para** asegurar que solo los usuarios autorizados puedan acceder a información sensible.
+---
 
-**Criterios:**
-- El sistema valida el token JWT.  
-- El rol determina el acceso a módulos.  
-- Se deniega el acceso cuando el rol no cumple los permisos.
+## **Historia 1 — Protección de Accesos**
+| Campo | Contenido |
+|-------|-----------|
+| **Como** | Superadmin |
+| **Quiero** | Que el sistema valide los roles |
+| **Para** | Asegurar que solo usuarios autorizados accedan a información sensible |
+
+**Criterios de aceptación**
+- El sistema valida el token JWT  
+- El rol determina el acceso  
+- Se deniega el acceso si no cumple permisos
 
 ---
 
-### **Historia 2 — Manejo Seguro de Credenciales**
-**Como** usuario,  
-**quiero** que mis contraseñas estén protegidas,  
-**para** evitar accesos no autorizados aunque la base de datos sea comprometida.
+## **Historia 2 — Manejo Seguro de Credenciales**
+| Campo | Contenido |
+|-------|-----------|
+| **Como** | Usuario |
+| **Quiero** | Que mis contraseñas estén protegidas |
+| **Para** | Evitar accesos no autorizados |
 
-**Criterios:**
-- Contraseñas cifradas con bcrypt.  
-- Nunca se almacenan claves en texto plano.  
-- Claves no se revelan en respuestas de la API.
-
----
-
-### **Historia 3 — Verificación de Datos**
-**Como** administrador,  
-**quiero** que los formularios y APIs validen los datos,  
-**para** evitar información maliciosa o manipulada.
-
-**Criterios:**
-- Validación de campos requeridos.  
-- Sanitización de texto y números.  
-- Errores controlados con mensajes claros.
+**Criterios**
+- Contraseñas cifradas con bcrypt  
+- No se almacenan en texto plano  
+- No se revelan en respuestas de API  
 
 ---
 
-### **Historia 4 — Sesiones Seguras**
-**Como** usuario,  
-**quiero** que mi sesión caduque automáticamente después de un tiempo,  
-**para** evitar que alguien use mi cuenta sin permiso.
+## **Historia 3 — Verificación de Datos**
+| Campo | Contenido |
+|-------|-----------|
+| **Como** | Administrador |
+| **Quiero** | Validación de formularios y APIs |
+| **Para** | Evitar datos maliciosos |
 
-**Criterios:**
-- Token JWT con tiempo de expiración.  
-- Expiración hace que las rutas protegidas devuelvan error 401.  
+**Criterios**
+- Validación de campos requeridos  
+- Sanitización de entradas  
+- Errores con mensajes claros  
+
+---
+
+## **Historia 4 — Sesiones Seguras**
+| Campo | Contenido |
+|-------|-----------|
+| **Como** | Usuario |
+| **Quiero** | Sesión con expiración automática |
+| **Para** | Evitar uso sin permiso |
+
+**Criterios**
+- JWT con expiración  
+- Acceso denegado (401) al expirar  
 
 ---
 
-### **Historia 5 — Seguridad de la Información**
-**Como** empresa,  
-**quiero** que los datos de facturación estén protegidos,  
-**para** cumplir estándares de seguridad y evitar manipulación.
+## **Historia 5 — Seguridad de la Información**
+| Campo | Contenido |
+|-------|-----------|
+| **Como** | Empresa |
+| **Quiero** | Datos de facturación protegidos |
+| **Para** | Cumplir estándares y evitar manipulaciones |
 
-**Criterios:**
-- Envío y recepción a través de HTTPS (en producción).  
-- Acceso a facturas solo por usuarios autorizados.  
-- Información protegida en la API.
+**Criterios**
+- HTTPS en producción  
+- Acceso restringido a facturas  
+- Protección de información en la API  
 
 ---
+
