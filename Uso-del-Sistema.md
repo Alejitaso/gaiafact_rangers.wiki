@@ -9,7 +9,8 @@ Documento con la descripción de la arquitectura, componentes principales y deta
 ## 2. Manual de Administradores 
 Guía para administradores, incluye gestión de usuarios, control de facturación, permisos y <br> configuraciones del sistema. <br>  
 
-[Manual Administrador.pdf](https://github.com/user-attachments/files/24062723/Manual.Administrador.pdf)
+
+[Manual de Administrador.pdf](https://github.com/user-attachments/files/24135673/Manual.de.Administrador.pdf)
 
 
 ---
@@ -17,7 +18,7 @@ Guía para administradores, incluye gestión de usuarios, control de facturació
 ## 3. Manual de Usuarios
 Instrucciones orientadas a usuarios y empleados sobre las funciones básicas del aplicativo. <br>
 
-[Manual de Usuarios.pdf](https://github.com/user-attachments/files/24060213/Manual.de.Usuarios.pdf)
+[Manual de Usuario.pdf](https://github.com/user-attachments/files/24135678/Manual.de.Usuario.pdf)
 
 
 ---
