@@ -578,3 +578,140 @@ Para considerar el sistema listo para producción:
 | C-P 025  | Integración Cliente–Factura              | Los datos del cliente se vinculan correctamente con la factura.                                           | Cumple           | Superado  |
 | C-P 026  | Usabilidad (Interfaz limpia)             | La interfaz es intuitiva y navegable.                                                                     | Cumple           | Superado  |
 | C-P 027  | Usabilidad en diferentes navegadores     | El sistema funciona correctamente en los principales navegadores.                                         | Cumple           | Superado  |
+
+
+---
+
+# 8. Pruebas Fallidas y Soluciones Implementadas
+
+A continuación se registran las pruebas que inicialmente fallaron durante el proceso de validación del sistema GaiaFact, junto con su causa raíz y la solución aplicada.
+
+---
+
+## 8.1 Resumen General de Pruebas Fallidas
+
+| Caso de Prueba | Módulo        | Descripción del Problema                                              | Estado Inicial | Estado Final |
+|----------------|---------------|------------------------------------------------------------------------|----------------|--------------|
+| CP-002         | Facturación   | Totales no se actualizaban al eliminar un producto de la factura     | Falló          | Solucionado  |
+| CP-007         | Ver PDF       | El PDF no mostraba correctamente el código QR                        | Falló          | Solucionado  |
+| CP-010         | Usuarios      | Campos no validados correctamente al registrar un usuario            | Falló          | Solucionado  |
+| CP-014         | Inventario    | Algunas imágenes de productos no cargaban                            | Falló          | Solucionado  |
+| CP-017         | Inventario    | El inventario no refrescaba datos recientes                          | Falló          | Solucionado  |
+| CP-022         | Contacto      | El toggle de la sección de contacto no cerraba correctamente         | Falló          | Solucionado  |
+
+---
+
+## 8.2 Detalle de Pruebas Fallidas
+
+### CP-002 — Error en el cálculo de totales
+
+**Problema detectado:**  
+Al eliminar un producto de la factura, los totales no se recalculaban correctamente.
+
+**Causa raíz:**  
+La función `actualizarTotales()` no se ejecutaba después de eliminar un ítem.
+
+**Solución:**  
+- Se agregó la llamada a la función dentro del evento de eliminación.  
+- Se actualizó la estructura del carrito antes del cálculo.
+
+**Resultado:**  
+Totales recalculados correctamente.
+
+---
+
+### CP-007 — Código QR no visible en PDF
+
+**Problema detectado:**  
+El PDF de la factura no mostraba el QR.
+
+**Causa raíz:**  
+El archivo temporal del QR tenía un nombre incompatible con la librería PDF.
+
+**Solución:**  
+- Se estandarizó el nombre del archivo.  
+- Se ajustó el tamaño antes de renderizar.
+
+**Resultado:**  
+El PDF muestra correctamente el QR.
+
+---
+
+### CP-010 — Validación incorrecta al registrar usuarios
+
+**Problema detectado:**  
+El sistema aceptaba correos no válidos al registrar un usuario.
+
+**Causa raíz:**  
+Expresión regular desactualizada en el backend.
+
+**Solución:**  
+- Se actualizó la expresión regular.  
+- Se implementó doble validación frontend/backend.
+
+**Resultado:**  
+Correos inválidos son rechazados correctamente.
+
+---
+
+### CP-014 — Imágenes de productos no cargaban
+
+**Problema detectado:**  
+Algunas imágenes no se mostraban en el inventario.
+
+**Causa raíz:**  
+Las rutas estáticas del servidor estaban mal referenciadas.
+
+**Solución:**  
+- Se reorganizó la carpeta `/uploads`.  
+- Se corrigió la ruta pública del servidor.
+
+**Resultado:**  
+Todas las imágenes cargan sin errores.
+
+---
+
+### CP-017 — Inventario no actualizaba datos recientes
+
+**Problema detectado:**  
+El botón "Actualizar Lista" no mostraba los cambios recientes.
+
+**Causa raíz:**  
+El fetch estaba usando datos cacheados.
+
+**Solución:**  
+- Se añadió `cache: "no-store"`.  
+- Se forzó recarga de datos desde la base.
+
+**Resultado:**  
+El inventario siempre muestra datos actualizados.
+
+---
+
+### CP-022 — Toggle de contacto no funcionaba correctamente
+
+**Problema detectado:**  
+La sección de contacto no se cerraba al hacer clic nuevamente.
+
+**Causa raíz:**  
+Conflicto entre listeners del menú principal.
+
+**Solución:**  
+- Se reorganizó el archivo JS.  
+- Se centralizó el evento toggle.
+
+**Resultado:**  
+La sección abre y cierra correctamente.
+
+---
+
+## 8.3 Conclusión
+
+Después de la corrección de los errores:
+
+- El 100% de las pruebas fueron superadas.  
+- No quedaron defectos críticos o altos pendientes.  
+- Las funcionalidades afectadas respondieron correctamente tras los ajustes.  
+- El sistema se considera **estable, confiable y listo para despliegue**.
+
+
