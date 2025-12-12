@@ -1,29 +1,9 @@
 # Documentación Principal: Sistema de Gestión GaiaFact
 ---
 ¡Bienvenidos a la Wiki de **GaiaFact**! Aquí se encuentra la documentación técnica y funcional del sistema de facturación electrónica.
+
 ---
-## 0.Que no hace el aplicativo 
 
-1. Validación y Certificación Legal Real con la DIAN:
-* Razón: El aplicativo simula el proceso de envío y recepción de la autoridad fiscal (DIAN) y genera un CUFE inventado.
-* Lo que no hace: No se conecta a los entornos de pruebas o producción reales de la DIAN ni utiliza certificados digitales legales para obtener una validez fiscal auténtica de las facturas.
-
-2. Procesamiento de Pagos y Conexión con Datáfonos (TPV):
-* Razón: El proyecto se enfoca en la emisión del documento fiscal, no en la gestión del dinero.
-* Lo que no hace: No tiene integración con terminales de punto de venta (datáfonos) o pasarelas de pago virtuales. Todos los pagos se registran como un registro manual en la factura, sin procesar la transacción financiera real de tarjetas de crédito/débito.
-
-3. Gestión de Documentos Post-Venta Fiscalmente Válidos:
-* Razón: Para simplificar el alcance, el proyecto se centra en la emisión inicial de la factura.
-* Lo que no hace: No tiene la funcionalidad para generar Notas de Crédito (por devoluciones o anulaciones) o Notas de Débito que requieran una segunda validación por parte de la autoridad fiscal para su validez legal.
-
-4. Generación de Reportes Contables y Fiscales Avanzados:
-* Razón: El énfasis está en la funcionalidad transaccional (crear, ver, registrar) y la simulación técnica.
-* Lo que no hace: No genera reportes periódicos y consolidados (ej. libros de IVA o informes de retenciones) que son necesarios para las declaraciones contables oficiales de una empresa.
-
-5. Auditoría y Trazabilidad Avanzada (Anti-Fraude):
-* Razón: El aplicativo implementa un registro de actividad básica mediante la ruta /logs, cumpliendo con el requisito fundamental de tener un seguimiento de las acciones de los usuarios.
-* Lo que no hace: no evita que un un super administrador malintencionado ejecute una acción un ("robo directo"), pero garantiza la trazabilidad y la identificación forense de quién, cuándo y cómo se comprometió el sistema
----
 
 ## 1. Estado Actual del Proyecto
 
@@ -50,9 +30,8 @@ Su objetivo principal es ofrecer un entorno seguro, escalable y funcional para l
 El diagrama de arquitectura es esencial porque permite visualizar de manera clara cómo está organizado el sistema, mostrando sus componentes principales y la forma en que se comunican entre sí. Esto facilita la comprensión del funcionamiento del software tanto para desarrolladores como para otros miembros del equipo
 
 <img width="1140" height="738" alt="Diagrama de Arquitectura (1)" src="https://github.com/user-attachments/assets/c65d7be1-6116-42f8-bab7-33684a2fb5c3" />
+
 ---
-
-
 
 
 ## 4. Módulos Principales del Sistema
@@ -106,6 +85,30 @@ El sistema GaiaFact fue desarrollado como una solución completa para la gestió
 
 - **Diseño responsive adaptado a dispositivos móviles**  
   La plataforma está optimizada para ajustarse correctamente a las pantallas de teléfonos y garantizar una experiencia fluida.
+
+---
+
+## Que no hace el aplicativo 
+
+1. Validación y Certificación Legal Real con la DIAN:
+* Razón: El aplicativo simula el proceso de envío y recepción de la autoridad fiscal (DIAN) y genera un CUFE inventado.
+* Lo que no hace: No se conecta a los entornos de pruebas o producción reales de la DIAN ni utiliza certificados digitales legales para obtener una validez fiscal auténtica de las facturas.
+
+2. Procesamiento de Pagos y Conexión con Datáfonos (TPV):
+* Razón: El proyecto se enfoca en la emisión del documento fiscal, no en la gestión del dinero.
+* Lo que no hace: No tiene integración con terminales de punto de venta (datáfonos) o pasarelas de pago virtuales. Todos los pagos se registran como un registro manual en la factura, sin procesar la transacción financiera real de tarjetas de crédito/débito.
+
+3. Gestión de Documentos Post-Venta Fiscalmente Válidos:
+* Razón: Para simplificar el alcance, el proyecto se centra en la emisión inicial de la factura.
+* Lo que no hace: No tiene la funcionalidad para generar Notas de Crédito (por devoluciones o anulaciones) o Notas de Débito que requieran una segunda validación por parte de la autoridad fiscal para su validez legal.
+
+4. Generación de Reportes Contables y Fiscales Avanzados:
+* Razón: El énfasis está en la funcionalidad transaccional (crear, ver, registrar) y la simulación técnica.
+* Lo que no hace: No genera reportes periódicos y consolidados (ej. libros de IVA o informes de retenciones) que son necesarios para las declaraciones contables oficiales de una empresa.
+
+5. Auditoría y Trazabilidad Avanzada (Anti-Fraude):
+* Razón: El aplicativo implementa un registro de actividad básica mediante la ruta /logs, cumpliendo con el requisito fundamental de tener un seguimiento de las acciones de los usuarios.
+* Lo que no hace: no evita que un un super administrador malintencionado ejecute una acción un ("robo directo"), pero garantiza la trazabilidad y la identificación forense de quién, cuándo y cómo se comprometió el sistema
 
 ---
 
