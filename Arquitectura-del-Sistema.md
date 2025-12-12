@@ -114,9 +114,10 @@ Incluye el diagrama general de componentes del sistema.
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/f14929ce-24f7-46d7-8a1f-5a279ae5feb1" alt="Diagrama de Componentes">
+![Diagrama de componentes](https://github.com/user-attachments/assets/baf1a8c0-4d11-4ce8-aeb1-990f2caeaac0)
 
 <br>
+
 
 - ### Ver diagrama de Componentes en PDF
 [Abrir carpeta en Drive](https://drive.google.com/drive/folders/1gL8jKeFMus--IoRpi-YIvGaLA0p0ndnK)
