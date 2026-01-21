@@ -1,2 +1,2 @@
 # Proyecto
-[[Diagramas Generales]]
+[[Historias de Usuario]]
