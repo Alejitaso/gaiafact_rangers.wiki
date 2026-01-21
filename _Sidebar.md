@@ -1,2 +1,2 @@
 # Proyecto
-[[Diagrama de clases]]
+[[Diagramas Generales]]
